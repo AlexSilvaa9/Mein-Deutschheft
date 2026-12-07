@@ -1,5 +1,5 @@
 {
-  "version": 9,
+  "version": 8,
   "words": [
     {
       "id": "word_001",
@@ -52,14 +52,7 @@
             "quantity": "short"
           }
         ],
-        "patterns": [
-          {
-            "patternId": "h-long",
-            "start": 1,
-            "end": 1,
-            "syllable": 1
-          }
-        ]
+        "patterns": []
       },
       "notes": "",
       "wordType": "phrase",
@@ -111,7 +104,7 @@
             "start": 2,
             "end": 2,
             "syllable": 1,
-            "quantity": "short"
+            "quantity": "long"
           },
           {
             "grapheme": "e",
@@ -193,7 +186,7 @@
             "start": 2,
             "end": 2,
             "syllable": 1,
-            "quantity": "short"
+            "quantity": "long"
           },
           {
             "grapheme": "e",
@@ -262,7 +255,7 @@
             "start": 2,
             "end": 2,
             "syllable": 1,
-            "quantity": "short"
+            "quantity": "long"
           },
           {
             "grapheme": "e",
@@ -366,12 +359,6 @@
             "start": 8,
             "end": 9,
             "syllable": 1
-          },
-          {
-            "patternId": "h-long",
-            "start": 9,
-            "end": 9,
-            "syllable": 1
           }
         ]
       },
@@ -420,7 +407,7 @@
             "start": 5,
             "end": 5,
             "syllable": 1,
-            "quantity": "short"
+            "quantity": "long"
           }
         ],
         "patterns": [
@@ -445,12 +432,6 @@
           {
             "patternId": "ch-soft",
             "start": 3,
-            "end": 4,
-            "syllable": 1
-          },
-          {
-            "patternId": "h-long",
-            "start": 4,
             "end": 4,
             "syllable": 1
           },
@@ -729,7 +710,7 @@
       ],
       "level": "A1",
       "plural": {
-        "form": "Entschuldigungn",
+        "form": "Entschuldigungen",
         "suffix": "",
         "umlaut": false,
         "vowelChanges": []
@@ -791,12 +772,6 @@
           {
             "patternId": "ch-soft",
             "start": 5,
-            "end": 6,
-            "syllable": 1
-          },
-          {
-            "patternId": "h-long",
-            "start": 6,
             "end": 6,
             "syllable": 1
           },
@@ -1182,7 +1157,7 @@
             "start": 4,
             "end": 4,
             "syllable": 1,
-            "quantity": "short"
+            "quantity": "long"
           },
           {
             "grapheme": "e",
@@ -1215,12 +1190,6 @@
             "patternId": "er",
             "start": 6,
             "end": 7,
-            "syllable": 1
-          },
-          {
-            "patternId": "h-long",
-            "start": 3,
-            "end": 3,
             "syllable": 1
           },
           {
@@ -1284,7 +1253,7 @@
             "start": 4,
             "end": 4,
             "syllable": 1,
-            "quantity": "short"
+            "quantity": "long"
           },
           {
             "grapheme": "e",
@@ -1324,12 +1293,6 @@
             "patternId": "er",
             "start": 6,
             "end": 7,
-            "syllable": 1
-          },
-          {
-            "patternId": "h-long",
-            "start": 3,
-            "end": 3,
             "syllable": 1
           },
           {
@@ -1746,399 +1709,6 @@
       "createdAt": "2026-01-21T00:00:00.000Z"
     },
     {
-      "id": "word_144",
-      "lemma": "Koch",
-      "article": "der",
-      "translations": [
-        {
-          "text": "el cocinero",
-          "language": "es"
-        },
-        {
-          "text": "cook",
-          "language": "en"
-        }
-      ],
-      "domains": [
-        "jobs"
-      ],
-      "sets": [
-        "a1_core"
-      ],
-      "level": "A1",
-      "plural": {
-        "form": "Köche",
-        "suffix": "",
-        "umlaut": true,
-        "vowelChanges": [
-          {
-            "from": "o",
-            "to": "ö"
-          }
-        ]
-      },
-      "pronunciation": {
-        "syllables": [
-          "Koch"
-        ],
-        "stress": {
-          "primary": 1,
-          "secondary": []
-        },
-        "vowels": [
-          {
-            "grapheme": "o",
-            "start": 2,
-            "end": 2,
-            "syllable": 1,
-            "quantity": "short"
-          }
-        ],
-        "patterns": []
-      },
-      "notes": "",
-      "wordType": "noun",
-      "createdAt": "2026-06-01T00:00:00.000Z"
-    },
-    {
-      "id": "word_145",
-      "lemma": "Köchin",
-      "article": "die",
-      "translations": [
-        {
-          "text": "la cocinera",
-          "language": "es"
-        },
-        {
-          "text": "female cook",
-          "language": "en"
-        }
-      ],
-      "domains": [
-        "jobs"
-      ],
-      "sets": [
-        "a1_core"
-      ],
-      "level": "A1",
-      "plural": {
-        "form": "Köchinnen",
-        "suffix": "",
-        "umlaut": false,
-        "vowelChanges": []
-      },
-      "pronunciation": {
-        "syllables": [
-          "Kö",
-          "chin"
-        ],
-        "stress": {
-          "primary": 1,
-          "secondary": []
-        },
-        "vowels": [
-          {
-            "grapheme": "ö",
-            "start": 2,
-            "end": 2,
-            "syllable": 1,
-            "quantity": "short"
-          },
-          {
-            "grapheme": "i",
-            "start": 5,
-            "end": 5,
-            "syllable": 2,
-            "quantity": "short"
-          }
-        ],
-        "patterns": []
-      },
-      "notes": "",
-      "wordType": "noun",
-      "createdAt": "2026-06-02T00:00:00.000Z"
-    },
-    {
-      "id": "word_146",
-      "lemma": "Polizist",
-      "article": "der",
-      "translations": [
-        {
-          "text": "el policía",
-          "language": "es"
-        },
-        {
-          "text": "police officer",
-          "language": "en"
-        }
-      ],
-      "domains": [
-        "jobs"
-      ],
-      "sets": [
-        "a1_core"
-      ],
-      "level": "A1",
-      "plural": {
-        "form": "Polizisten",
-        "suffix": "",
-        "umlaut": false,
-        "vowelChanges": []
-      },
-      "pronunciation": {
-        "syllables": [
-          "Po",
-          "li",
-          "zist"
-        ],
-        "stress": {
-          "primary": 3,
-          "secondary": []
-        },
-        "vowels": [
-          {
-            "grapheme": "o",
-            "start": 2,
-            "end": 2,
-            "syllable": 1,
-            "quantity": "short"
-          },
-          {
-            "grapheme": "i",
-            "start": 4,
-            "end": 4,
-            "syllable": 2,
-            "quantity": "short"
-          },
-          {
-            "grapheme": "i",
-            "start": 7,
-            "end": 7,
-            "syllable": 3,
-            "quantity": "short"
-          }
-        ],
-        "patterns": []
-      },
-      "notes": "",
-      "wordType": "noun",
-      "createdAt": "2026-06-03T00:00:00.000Z"
-    },
-    {
-      "id": "word_147",
-      "lemma": "Polizistin",
-      "article": "die",
-      "translations": [
-        {
-          "text": "la policía",
-          "language": "es"
-        },
-        {
-          "text": "female police officer",
-          "language": "en"
-        }
-      ],
-      "domains": [
-        "jobs"
-      ],
-      "sets": [
-        "a1_core"
-      ],
-      "level": "A1",
-      "plural": {
-        "form": "Polizistinnen",
-        "suffix": "",
-        "umlaut": false,
-        "vowelChanges": []
-      },
-      "pronunciation": {
-        "syllables": [
-          "Po",
-          "li",
-          "zis",
-          "tin"
-        ],
-        "stress": {
-          "primary": 3,
-          "secondary": []
-        },
-        "vowels": [
-          {
-            "grapheme": "o",
-            "start": 2,
-            "end": 2,
-            "syllable": 1,
-            "quantity": "short"
-          },
-          {
-            "grapheme": "i",
-            "start": 4,
-            "end": 4,
-            "syllable": 2,
-            "quantity": "short"
-          },
-          {
-            "grapheme": "i",
-            "start": 7,
-            "end": 7,
-            "syllable": 3,
-            "quantity": "short"
-          },
-          {
-            "grapheme": "i",
-            "start": 10,
-            "end": 10,
-            "syllable": 4,
-            "quantity": "short"
-          }
-        ],
-        "patterns": []
-      },
-      "notes": "",
-      "wordType": "noun",
-      "createdAt": "2026-06-04T00:00:00.000Z"
-    },
-    {
-      "id": "word_148",
-      "lemma": "Verkäufer",
-      "article": "der",
-      "translations": [
-        {
-          "text": "el vendedor",
-          "language": "es"
-        },
-        {
-          "text": "salesperson",
-          "language": "en"
-        }
-      ],
-      "domains": [
-        "jobs"
-      ],
-      "sets": [
-        "a1_core"
-      ],
-      "level": "A1",
-      "plural": {
-        "form": "Verkäufer",
-        "suffix": "",
-        "umlaut": false,
-        "vowelChanges": []
-      },
-      "pronunciation": {
-        "syllables": [
-          "Ver",
-          "käu",
-          "fer"
-        ],
-        "stress": {
-          "primary": 2,
-          "secondary": []
-        },
-        "vowels": [
-          {
-            "grapheme": "e",
-            "start": 2,
-            "end": 2,
-            "syllable": 1,
-            "quantity": "short"
-          },
-          {
-            "grapheme": "äu",
-            "start": 4,
-            "end": 5,
-            "syllable": 2,
-            "quantity": "short"
-          },
-          {
-            "grapheme": "e",
-            "start": 8,
-            "end": 8,
-            "syllable": 3,
-            "quantity": "short"
-          }
-        ],
-        "patterns": []
-      },
-      "notes": "",
-      "wordType": "noun",
-      "createdAt": "2026-06-05T00:00:00.000Z"
-    },
-    {
-      "id": "word_149",
-      "lemma": "Verkäuferin",
-      "article": "die",
-      "translations": [
-        {
-          "text": "la vendedora",
-          "language": "es"
-        },
-        {
-          "text": "female salesperson",
-          "language": "en"
-        }
-      ],
-      "domains": [
-        "jobs"
-      ],
-      "sets": [
-        "a1_core"
-      ],
-      "level": "A1",
-      "plural": {
-        "form": "Verkäuferinnen",
-        "suffix": "",
-        "umlaut": false,
-        "vowelChanges": []
-      },
-      "pronunciation": {
-        "syllables": [
-          "Ver",
-          "käu",
-          "fe",
-          "rin"
-        ],
-        "stress": {
-          "primary": 2,
-          "secondary": []
-        },
-        "vowels": [
-          {
-            "grapheme": "e",
-            "start": 2,
-            "end": 2,
-            "syllable": 1,
-            "quantity": "short"
-          },
-          {
-            "grapheme": "äu",
-            "start": 4,
-            "end": 5,
-            "syllable": 2,
-            "quantity": "short"
-          },
-          {
-            "grapheme": "e",
-            "start": 8,
-            "end": 8,
-            "syllable": 3,
-            "quantity": "short"
-          },
-          {
-            "grapheme": "i",
-            "start": 10,
-            "end": 10,
-            "syllable": 4,
-            "quantity": "short"
-          }
-        ],
-        "patterns": []
-      },
-      "notes": "",
-      "wordType": "noun",
-      "createdAt": "2026-06-06T00:00:00.000Z"
-    },
-    {
       "id": "word_022",
       "lemma": "Arbeit",
       "article": "die",
@@ -2436,7 +2006,7 @@
             "start": 4,
             "end": 4,
             "syllable": 1,
-            "quantity": "short"
+            "quantity": "long"
           },
           {
             "grapheme": "e",
@@ -2462,12 +2032,6 @@
           {
             "patternId": "ch-soft",
             "start": 5,
-            "end": 6,
-            "syllable": 1
-          },
-          {
-            "patternId": "h-long",
-            "start": 6,
             "end": 6,
             "syllable": 1
           },
@@ -2543,12 +2107,6 @@
           {
             "patternId": "ch-soft",
             "start": 6,
-            "end": 7,
-            "syllable": 1
-          },
-          {
-            "patternId": "h-long",
-            "start": 7,
             "end": 7,
             "syllable": 1
           },
@@ -2639,12 +2197,6 @@
             "start": 7,
             "end": 8,
             "syllable": 1
-          },
-          {
-            "patternId": "h-long",
-            "start": 8,
-            "end": 8,
-            "syllable": 1
           }
         ]
       },
@@ -2725,12 +2277,6 @@
           {
             "patternId": "ch-soft",
             "start": 7,
-            "end": 8,
-            "syllable": 1
-          },
-          {
-            "patternId": "h-long",
-            "start": 8,
             "end": 8,
             "syllable": 1
           }
@@ -2978,14 +2524,7 @@
             "quantity": "short"
           }
         ],
-        "patterns": [
-          {
-            "patternId": "h-long",
-            "start": 1,
-            "end": 1,
-            "syllable": 1
-          }
-        ]
+        "patterns": []
       },
       "notes": "",
       "wordType": "verb",
@@ -3134,12 +2673,6 @@
             "syllable": 1
           },
           {
-            "patternId": "h-long",
-            "start": 6,
-            "end": 6,
-            "syllable": 1
-          },
-          {
             "patternId": "r",
             "start": 3,
             "end": 3,
@@ -3193,7 +2726,7 @@
             "start": 2,
             "end": 2,
             "syllable": 1,
-            "quantity": "short"
+            "quantity": "long"
           },
           {
             "grapheme": "e",
@@ -3204,12 +2737,6 @@
           }
         ],
         "patterns": [
-          {
-            "patternId": "h-long",
-            "start": 1,
-            "end": 1,
-            "syllable": 1
-          },
           {
             "patternId": "umlaut-o",
             "start": 2,
@@ -3292,12 +2819,6 @@
             "start": 3,
             "end": 4,
             "syllable": 1
-          },
-          {
-            "patternId": "h-long",
-            "start": 4,
-            "end": 4,
-            "syllable": 1
           }
         ]
       },
@@ -3367,12 +2888,6 @@
           {
             "patternId": "ch-soft",
             "start": 3,
-            "end": 4,
-            "syllable": 1
-          },
-          {
-            "patternId": "h-long",
-            "start": 4,
             "end": 4,
             "syllable": 1
           }
@@ -3645,12 +3160,6 @@
             "patternId": "w",
             "start": 4,
             "end": 4,
-            "syllable": 1
-          },
-          {
-            "patternId": "h-long",
-            "start": 3,
-            "end": 3,
             "syllable": 1
           }
         ]
@@ -4009,7 +3518,7 @@
             "start": 2,
             "end": 2,
             "syllable": 1,
-            "quantity": "short"
+            "quantity": "long"
           },
           {
             "grapheme": "e",
@@ -4100,12 +3609,6 @@
             "patternId": "ei",
             "start": 5,
             "end": 6,
-            "syllable": 1
-          },
-          {
-            "patternId": "h-long",
-            "start": 3,
-            "end": 3,
             "syllable": 1
           },
           {
@@ -4324,12 +3827,6 @@
             "start": 2,
             "end": 3,
             "syllable": 1
-          },
-          {
-            "patternId": "h-long",
-            "start": 3,
-            "end": 3,
-            "syllable": 1
           }
         ]
       },
@@ -4378,7 +3875,7 @@
             "start": 4,
             "end": 4,
             "syllable": 1,
-            "quantity": "short"
+            "quantity": "long"
           }
         ],
         "patterns": [
@@ -4397,12 +3894,6 @@
           {
             "patternId": "ch-soft",
             "start": 2,
-            "end": 3,
-            "syllable": 1
-          },
-          {
-            "patternId": "h-long",
-            "start": 3,
             "end": 3,
             "syllable": 1
           },
@@ -4571,7 +4062,7 @@
             "start": 2,
             "end": 2,
             "syllable": 1,
-            "quantity": "short"
+            "quantity": "long"
           },
           {
             "grapheme": "o",
@@ -4715,6 +4206,13 @@
             "end": 2,
             "syllable": 1,
             "quantity": "short"
+          },
+          {
+            "grapheme": "é",
+            "start": 4,
+            "end": 4,
+            "syllable": 2,
+            "quantity": "long"
           }
         ],
         "patterns": []
@@ -4861,12 +4359,6 @@
             "patternId": "er",
             "start": 6,
             "end": 7,
-            "syllable": 1
-          },
-          {
-            "patternId": "h-long",
-            "start": 2,
-            "end": 2,
             "syllable": 1
           },
           {
@@ -5023,12 +4515,6 @@
             "start": 4,
             "end": 4,
             "syllable": 1
-          },
-          {
-            "patternId": "h-long",
-            "start": 3,
-            "end": 3,
-            "syllable": 1
           }
         ]
       },
@@ -5092,12 +4578,6 @@
         ],
         "patterns": [
           {
-            "patternId": "h-long",
-            "start": 1,
-            "end": 1,
-            "syllable": 1
-          },
-          {
             "patternId": "au",
             "start": 2,
             "end": 3,
@@ -5153,7 +4633,7 @@
             "start": 2,
             "end": 2,
             "syllable": 1,
-            "quantity": "short"
+            "quantity": "long"
           },
           {
             "grapheme": "au",
@@ -5164,12 +4644,6 @@
           }
         ],
         "patterns": [
-          {
-            "patternId": "h-long",
-            "start": 4,
-            "end": 4,
-            "syllable": 1
-          },
           {
             "patternId": "au",
             "start": 5,
@@ -5243,7 +4717,7 @@
             "start": 3,
             "end": 3,
             "syllable": 1,
-            "quantity": "short"
+            "quantity": "long"
           },
           {
             "grapheme": "e",
@@ -5261,12 +4735,6 @@
           }
         ],
         "patterns": [
-          {
-            "patternId": "h-long",
-            "start": 8,
-            "end": 8,
-            "syllable": 1
-          },
           {
             "patternId": "au",
             "start": 9,
@@ -5371,12 +4839,6 @@
             "syllable": 1
           },
           {
-            "patternId": "h-long",
-            "start": 8,
-            "end": 8,
-            "syllable": 1
-          },
-          {
             "patternId": "au",
             "start": 9,
             "end": 10,
@@ -5466,12 +4928,6 @@
           {
             "patternId": "ch-soft",
             "start": 4,
-            "end": 5,
-            "syllable": 1
-          },
-          {
-            "patternId": "h-long",
-            "start": 5,
             "end": 5,
             "syllable": 1
           },
@@ -5596,14 +5052,7 @@
             "quantity": "short"
           }
         ],
-        "patterns": [
-          {
-            "patternId": "h-long",
-            "start": 1,
-            "end": 1,
-            "syllable": 1
-          }
-        ]
+        "patterns": []
       },
       "notes": "",
       "wordType": "noun",
@@ -5721,7 +5170,7 @@
             "start": 2,
             "end": 2,
             "syllable": 1,
-            "quantity": "short"
+            "quantity": "long"
           }
         ],
         "patterns": [
@@ -5845,7 +5294,7 @@
             "start": 6,
             "end": 6,
             "syllable": 2,
-            "quantity": "short"
+            "quantity": "long"
           }
         ],
         "patterns": [
@@ -5913,7 +5362,7 @@
             "start": 2,
             "end": 2,
             "syllable": 1,
-            "quantity": "short"
+            "quantity": "long"
           },
           {
             "grapheme": "e",
@@ -5923,14 +5372,7 @@
             "quantity": "short"
           }
         ],
-        "patterns": [
-          {
-            "patternId": "h-long",
-            "start": 1,
-            "end": 1,
-            "syllable": 1
-          }
-        ]
+        "patterns": []
       },
       "notes": "",
       "wordType": "noun",
@@ -5973,18 +5415,11 @@
         },
         "vowels": [
           {
-            "grapheme": "e",
+            "grapheme": "ee",
             "start": 2,
-            "end": 2,
-            "syllable": 1,
-            "quantity": "short"
-          },
-          {
-            "grapheme": "e",
-            "start": 3,
             "end": 3,
             "syllable": 1,
-            "quantity": "short"
+            "quantity": "long"
           }
         ],
         "patterns": []
@@ -6090,18 +5525,11 @@
         },
         "vowels": [
           {
-            "grapheme": "e",
+            "grapheme": "ee",
             "start": 2,
-            "end": 2,
-            "syllable": 1,
-            "quantity": "short"
-          },
-          {
-            "grapheme": "e",
-            "start": 3,
             "end": 3,
             "syllable": 1,
-            "quantity": "short"
+            "quantity": "long"
           }
         ],
         "patterns": [
@@ -6229,7 +5657,7 @@
             "start": 4,
             "end": 4,
             "syllable": 1,
-            "quantity": "short"
+            "quantity": "long"
           },
           {
             "grapheme": "e",
@@ -6523,7 +5951,7 @@
         "patterns": []
       },
       "notes": "",
-      "wordType": "adjective",
+      "wordType": "phrase",
       "createdAt": "2026-03-22T00:00:00.000Z"
     },
     {
@@ -6584,12 +6012,6 @@
             "syllable": 1
           },
           {
-            "patternId": "h-long",
-            "start": 4,
-            "end": 4,
-            "syllable": 1
-          },
-          {
             "patternId": "r",
             "start": 1,
             "end": 1,
@@ -6598,7 +6020,7 @@
         ]
       },
       "notes": "",
-      "wordType": "adjective",
+      "wordType": "phrase",
       "createdAt": "2026-03-23T00:00:00.000Z"
     },
     {
@@ -6636,8 +6058,10 @@
           "aus"
         ],
         "stress": {
-          "primary": 4,
-          "secondary": []
+          "primary": 2,
+          "secondary": [
+            4
+          ]
         },
         "vowels": [
           {
@@ -6652,7 +6076,7 @@
             "start": 4,
             "end": 4,
             "syllable": 2,
-            "quantity": "short"
+            "quantity": "long"
           },
           {
             "grapheme": "e",
@@ -6691,7 +6115,7 @@
         ]
       },
       "notes": "",
-      "wordType": "adjective",
+      "wordType": "phrase",
       "createdAt": "2026-03-24T00:00:00.000Z"
     },
     {
@@ -6872,7 +6296,7 @@
             "start": 4,
             "end": 4,
             "syllable": 1,
-            "quantity": "short"
+            "quantity": "long"
           },
           {
             "grapheme": "e",
@@ -6971,7 +6395,7 @@
             "start": 2,
             "end": 2,
             "syllable": 1,
-            "quantity": "short"
+            "quantity": "long"
           }
         ],
         "patterns": [
@@ -7028,7 +6452,7 @@
             "start": 1,
             "end": 1,
             "syllable": 1,
-            "quantity": "short"
+            "quantity": "long"
           },
           {
             "grapheme": "a",
@@ -7188,12 +6612,6 @@
           {
             "patternId": "ch-soft",
             "start": 2,
-            "end": 3,
-            "syllable": 1
-          },
-          {
-            "patternId": "h-long",
-            "start": 3,
             "end": 3,
             "syllable": 1
           }
@@ -7428,17 +6846,11 @@
             "start": 3,
             "end": 4,
             "syllable": 1
-          },
-          {
-            "patternId": "h-long",
-            "start": 4,
-            "end": 4,
-            "syllable": 1
           }
         ]
       },
       "notes": "",
-      "wordType": "adjective",
+      "wordType": "phrase",
       "createdAt": "2026-04-03T00:00:00.000Z"
     },
     {
@@ -7495,7 +6907,7 @@
         ]
       },
       "notes": "",
-      "wordType": "adjective",
+      "wordType": "phrase",
       "createdAt": "2026-04-04T00:00:00.000Z"
     },
     {
@@ -7549,7 +6961,7 @@
             "start": 5,
             "end": 5,
             "syllable": 2,
-            "quantity": "short"
+            "quantity": "long"
           }
         ],
         "patterns": []
@@ -7609,7 +7021,7 @@
             "start": 7,
             "end": 7,
             "syllable": 2,
-            "quantity": "short"
+            "quantity": "long"
           }
         ],
         "patterns": [
@@ -7703,12 +7115,6 @@
             "start": 5,
             "end": 5,
             "syllable": 1
-          },
-          {
-            "patternId": "h-long",
-            "start": 8,
-            "end": 8,
-            "syllable": 1
           }
         ]
       },
@@ -7775,7 +7181,7 @@
             "start": 9,
             "end": 9,
             "syllable": 3,
-            "quantity": "short"
+            "quantity": "long"
           }
         ],
         "patterns": [
@@ -7854,7 +7260,7 @@
             "start": 6,
             "end": 6,
             "syllable": 2,
-            "quantity": "short"
+            "quantity": "long"
           }
         ],
         "patterns": [
@@ -7927,7 +7333,7 @@
             "start": 6,
             "end": 6,
             "syllable": 2,
-            "quantity": "short"
+            "quantity": "long"
           }
         ],
         "patterns": [
@@ -7994,7 +7400,7 @@
             "start": 6,
             "end": 6,
             "syllable": 2,
-            "quantity": "short"
+            "quantity": "long"
           }
         ],
         "patterns": []
@@ -8057,12 +7463,6 @@
         ],
         "patterns": [
           {
-            "patternId": "h-long",
-            "start": 1,
-            "end": 1,
-            "syllable": 1
-          },
-          {
             "patternId": "eu",
             "start": 2,
             "end": 3,
@@ -8071,7 +7471,7 @@
         ]
       },
       "notes": "",
-      "wordType": "adjective",
+      "wordType": "phrase",
       "createdAt": "2026-04-12T00:00:00.000Z"
     },
     {
@@ -8136,7 +7536,7 @@
         ]
       },
       "notes": "",
-      "wordType": "adjective",
+      "wordType": "phrase",
       "createdAt": "2026-04-13T00:00:00.000Z"
     },
     {
@@ -8616,12 +8016,6 @@
             "start": 3,
             "end": 4,
             "syllable": 1
-          },
-          {
-            "patternId": "h-long",
-            "start": 4,
-            "end": 4,
-            "syllable": 1
           }
         ]
       },
@@ -8748,12 +8142,6 @@
           {
             "patternId": "ch-soft",
             "start": 2,
-            "end": 3,
-            "syllable": 1
-          },
-          {
-            "patternId": "h-long",
-            "start": 3,
             "end": 3,
             "syllable": 1
           }
@@ -9215,12 +8603,6 @@
             "patternId": "er",
             "start": 5,
             "end": 6,
-            "syllable": 1
-          },
-          {
-            "patternId": "h-long",
-            "start": 1,
-            "end": 1,
             "syllable": 1
           },
           {
@@ -9936,7 +9318,7 @@
             "start": 2,
             "end": 2,
             "syllable": 1,
-            "quantity": "short"
+            "quantity": "long"
           },
           {
             "grapheme": "o",
@@ -9993,7 +9375,7 @@
             "start": 2,
             "end": 2,
             "syllable": 1,
-            "quantity": "short"
+            "quantity": "long"
           }
         ],
         "patterns": []
@@ -10044,7 +9426,7 @@
             "start": 3,
             "end": 3,
             "syllable": 1,
-            "quantity": "short"
+            "quantity": "long"
           },
           {
             "grapheme": "e",
@@ -10159,7 +9541,7 @@
             "start": 2,
             "end": 2,
             "syllable": 1,
-            "quantity": "short"
+            "quantity": "long"
           }
         ],
         "patterns": []
@@ -10209,7 +9591,7 @@
             "start": 2,
             "end": 2,
             "syllable": 1,
-            "quantity": "short"
+            "quantity": "long"
           }
         ],
         "patterns": []
@@ -10262,7 +9644,7 @@
             "start": 3,
             "end": 3,
             "syllable": 1,
-            "quantity": "short"
+            "quantity": "long"
           }
         ],
         "patterns": []
@@ -10363,7 +9745,7 @@
             "start": 2,
             "end": 2,
             "syllable": 1,
-            "quantity": "short"
+            "quantity": "long"
           },
           {
             "grapheme": "e",
@@ -10421,7 +9803,7 @@
             "start": 2,
             "end": 2,
             "syllable": 1,
-            "quantity": "short"
+            "quantity": "long"
           },
           {
             "grapheme": "e",
@@ -10670,8 +10052,8 @@
       ],
       "level": "A1",
       "plural": {
-        "form": "Zeite",
-        "suffix": "e",
+        "form": "Zeiten",
+        "suffix": "en",
         "umlaut": false,
         "vowelChanges": []
       },
@@ -10692,11 +10074,425 @@
             "quantity": "long"
           }
         ],
-        "patterns": []
+        "patterns": [
+          {
+            "patternId": "ei",
+            "start": 2,
+            "end": 3,
+            "syllable": 1
+          }
+        ]
       },
       "notes": "",
       "wordType": "noun",
       "createdAt": "2026-05-23T00:00:00.000Z"
+    },
+    {
+      "id": "word_144",
+      "lemma": "Koch",
+      "article": "der",
+      "translations": [
+        {
+          "text": "el cocinero",
+          "language": "es"
+        },
+        {
+          "text": "cook",
+          "language": "en"
+        }
+      ],
+      "domains": [
+        "jobs"
+      ],
+      "sets": [
+        "a1_core"
+      ],
+      "level": "A1",
+      "plural": {
+        "form": "Köche",
+        "suffix": "",
+        "umlaut": true,
+        "vowelChanges": [
+          {
+            "from": "o",
+            "to": "ö"
+          }
+        ]
+      },
+      "pronunciation": {
+        "syllables": [
+          "Koch"
+        ],
+        "stress": {
+          "primary": 1,
+          "secondary": []
+        },
+        "vowels": [
+          {
+            "grapheme": "o",
+            "start": 2,
+            "end": 2,
+            "syllable": 1,
+            "quantity": "short"
+          }
+        ],
+        "patterns": []
+      },
+      "notes": "",
+      "wordType": "noun",
+      "createdAt": "2026-06-01T00:00:00.000Z"
+    },
+    {
+      "id": "word_145",
+      "lemma": "Köchin",
+      "article": "die",
+      "translations": [
+        {
+          "text": "la cocinera",
+          "language": "es"
+        },
+        {
+          "text": "female cook",
+          "language": "en"
+        }
+      ],
+      "domains": [
+        "jobs"
+      ],
+      "sets": [
+        "a1_core"
+      ],
+      "level": "A1",
+      "plural": {
+        "form": "Köchinnen",
+        "suffix": "",
+        "umlaut": false,
+        "vowelChanges": []
+      },
+      "pronunciation": {
+        "syllables": [
+          "Kö",
+          "chin"
+        ],
+        "stress": {
+          "primary": 1,
+          "secondary": []
+        },
+        "vowels": [
+          {
+            "grapheme": "ö",
+            "start": 2,
+            "end": 2,
+            "syllable": 1,
+            "quantity": "short"
+          },
+          {
+            "grapheme": "i",
+            "start": 5,
+            "end": 5,
+            "syllable": 2,
+            "quantity": "short"
+          }
+        ],
+        "patterns": []
+      },
+      "notes": "",
+      "wordType": "noun",
+      "createdAt": "2026-06-02T00:00:00.000Z"
+    },
+    {
+      "id": "word_146",
+      "lemma": "Polizist",
+      "article": "der",
+      "translations": [
+        {
+          "text": "el policía",
+          "language": "es"
+        },
+        {
+          "text": "police officer",
+          "language": "en"
+        }
+      ],
+      "domains": [
+        "jobs"
+      ],
+      "sets": [
+        "a1_core"
+      ],
+      "level": "A1",
+      "plural": {
+        "form": "Polizisten",
+        "suffix": "",
+        "umlaut": false,
+        "vowelChanges": []
+      },
+      "pronunciation": {
+        "syllables": [
+          "Po",
+          "li",
+          "zist"
+        ],
+        "stress": {
+          "primary": 3,
+          "secondary": []
+        },
+        "vowels": [
+          {
+            "grapheme": "o",
+            "start": 2,
+            "end": 2,
+            "syllable": 1,
+            "quantity": "short"
+          },
+          {
+            "grapheme": "i",
+            "start": 4,
+            "end": 4,
+            "syllable": 2,
+            "quantity": "short"
+          },
+          {
+            "grapheme": "i",
+            "start": 6,
+            "end": 6,
+            "syllable": 3,
+            "quantity": "short"
+          }
+        ],
+        "patterns": []
+      },
+      "notes": "",
+      "wordType": "noun",
+      "createdAt": "2026-06-03T00:00:00.000Z"
+    },
+    {
+      "id": "word_147",
+      "lemma": "Polizistin",
+      "article": "die",
+      "translations": [
+        {
+          "text": "la policía",
+          "language": "es"
+        },
+        {
+          "text": "female police officer",
+          "language": "en"
+        }
+      ],
+      "domains": [
+        "jobs"
+      ],
+      "sets": [
+        "a1_core"
+      ],
+      "level": "A1",
+      "plural": {
+        "form": "Polizistinnen",
+        "suffix": "",
+        "umlaut": false,
+        "vowelChanges": []
+      },
+      "pronunciation": {
+        "syllables": [
+          "Po",
+          "li",
+          "zis",
+          "tin"
+        ],
+        "stress": {
+          "primary": 3,
+          "secondary": []
+        },
+        "vowels": [
+          {
+            "grapheme": "o",
+            "start": 2,
+            "end": 2,
+            "syllable": 1,
+            "quantity": "short"
+          },
+          {
+            "grapheme": "i",
+            "start": 4,
+            "end": 4,
+            "syllable": 2,
+            "quantity": "short"
+          },
+          {
+            "grapheme": "i",
+            "start": 6,
+            "end": 6,
+            "syllable": 3,
+            "quantity": "short"
+          },
+          {
+            "grapheme": "i",
+            "start": 9,
+            "end": 9,
+            "syllable": 4,
+            "quantity": "short"
+          }
+        ],
+        "patterns": []
+      },
+      "notes": "",
+      "wordType": "noun",
+      "createdAt": "2026-06-04T00:00:00.000Z"
+    },
+    {
+      "id": "word_148",
+      "lemma": "Verkäufer",
+      "article": "der",
+      "translations": [
+        {
+          "text": "el vendedor",
+          "language": "es"
+        },
+        {
+          "text": "salesperson",
+          "language": "en"
+        }
+      ],
+      "domains": [
+        "jobs"
+      ],
+      "sets": [
+        "a1_core"
+      ],
+      "level": "A1",
+      "plural": {
+        "form": "Verkäufer",
+        "suffix": "",
+        "umlaut": false,
+        "vowelChanges": []
+      },
+      "pronunciation": {
+        "syllables": [
+          "Ver",
+          "käu",
+          "fer"
+        ],
+        "stress": {
+          "primary": 2,
+          "secondary": []
+        },
+        "vowels": [
+          {
+            "grapheme": "e",
+            "start": 2,
+            "end": 2,
+            "syllable": 1,
+            "quantity": "short"
+          },
+          {
+            "grapheme": "äu",
+            "start": 5,
+            "end": 6,
+            "syllable": 2,
+            "quantity": "long"
+          },
+          {
+            "grapheme": "e",
+            "start": 8,
+            "end": 8,
+            "syllable": 3,
+            "quantity": "short"
+          }
+        ],
+        "patterns": [
+          {
+            "patternId": "eu",
+            "start": 5,
+            "end": 6,
+            "syllable": 2
+          }
+        ]
+      },
+      "notes": "",
+      "wordType": "noun",
+      "createdAt": "2026-06-05T00:00:00.000Z"
+    },
+    {
+      "id": "word_149",
+      "lemma": "Verkäuferin",
+      "article": "die",
+      "translations": [
+        {
+          "text": "la vendedora",
+          "language": "es"
+        },
+        {
+          "text": "female salesperson",
+          "language": "en"
+        }
+      ],
+      "domains": [
+        "jobs"
+      ],
+      "sets": [
+        "a1_core"
+      ],
+      "level": "A1",
+      "plural": {
+        "form": "Verkäuferinnen",
+        "suffix": "",
+        "umlaut": false,
+        "vowelChanges": []
+      },
+      "pronunciation": {
+        "syllables": [
+          "Ver",
+          "käu",
+          "fe",
+          "rin"
+        ],
+        "stress": {
+          "primary": 2,
+          "secondary": []
+        },
+        "vowels": [
+          {
+            "grapheme": "e",
+            "start": 2,
+            "end": 2,
+            "syllable": 1,
+            "quantity": "short"
+          },
+          {
+            "grapheme": "äu",
+            "start": 5,
+            "end": 6,
+            "syllable": 2,
+            "quantity": "long"
+          },
+          {
+            "grapheme": "e",
+            "start": 8,
+            "end": 8,
+            "syllable": 3,
+            "quantity": "short"
+          },
+          {
+            "grapheme": "i",
+            "start": 10,
+            "end": 10,
+            "syllable": 4,
+            "quantity": "short"
+          }
+        ],
+        "patterns": [
+          {
+            "patternId": "eu",
+            "start": 5,
+            "end": 6,
+            "syllable": 2
+          }
+        ]
+      },
+      "notes": "",
+      "wordType": "noun",
+      "createdAt": "2026-06-06T00:00:00.000Z"
     },
     {
       "id": "word_150",
@@ -10735,18 +10531,11 @@
         },
         "vowels": [
           {
-            "grapheme": "e",
+            "grapheme": "ee",
             "start": 2,
-            "end": 2,
-            "syllable": 1,
-            "quantity": "short"
-          },
-          {
-            "grapheme": "e",
-            "start": 3,
             "end": 3,
             "syllable": 1,
-            "quantity": "short"
+            "quantity": "long"
           }
         ],
         "patterns": []
@@ -10799,7 +10588,7 @@
             "start": 2,
             "end": 2,
             "syllable": 1,
-            "quantity": "short"
+            "quantity": "long"
           }
         ],
         "patterns": []
@@ -10853,7 +10642,7 @@
             "start": 2,
             "end": 2,
             "syllable": 1,
-            "quantity": "short"
+            "quantity": "long"
           },
           {
             "grapheme": "e",
@@ -10873,187 +10662,6 @@
       "isRelated": true
     },
     {
-      "id": "base_word_see",
-      "lemma": "See",
-      "article": "der",
-      "translations": [
-        {
-          "text": "el lago",
-          "language": "es"
-        },
-        {
-          "text": "lake",
-          "language": "en"
-        }
-      ],
-      "domains": [
-        "landscape"
-      ],
-      "sets": [
-        "a1_core"
-      ],
-      "level": "A1",
-      "plural": {
-        "form": "Seen",
-        "suffix": "",
-        "umlaut": false,
-        "vowelChanges": []
-      },
-      "pronunciation": {
-        "syllables": [
-          "See"
-        ],
-        "stress": {
-          "primary": 1,
-          "secondary": []
-        },
-        "vowels": [
-          {
-            "grapheme": "e",
-            "start": 2,
-            "end": 2,
-            "syllable": 1,
-            "quantity": "short"
-          },
-          {
-            "grapheme": "e",
-            "start": 3,
-            "end": 3,
-            "syllable": 1,
-            "quantity": "short"
-          }
-        ],
-        "patterns": []
-      },
-      "notes": "",
-      "wordType": "noun",
-      "createdAt": "2026-03-14T00:00:00.000Z",
-      "isBase": true,
-      "isRelated": false,
-      "articles": [
-        "der",
-        "die"
-      ]
-    },
-    {
-      "id": "base_word_bahn",
-      "lemma": "Bahn",
-      "article": "die",
-      "translations": [
-        {
-          "text": "ferrocarril",
-          "language": "es"
-        },
-        {
-          "text": "railway",
-          "language": "en"
-        }
-      ],
-      "domains": [
-        "transport"
-      ],
-      "sets": [
-        "a1_core"
-      ],
-      "level": "A1",
-      "plural": {
-        "form": "Bahne",
-        "suffix": "e",
-        "umlaut": false,
-        "vowelChanges": []
-      },
-      "pronunciation": {
-        "syllables": [
-          "Bahn"
-        ],
-        "stress": {
-          "primary": 1,
-          "secondary": []
-        },
-        "vowels": [
-          {
-            "grapheme": "a",
-            "start": 2,
-            "end": 2,
-            "syllable": 1,
-            "quantity": "short"
-          }
-        ],
-        "patterns": []
-      },
-      "notes": "",
-      "wordType": "noun",
-      "createdAt": "2026-05-14T00:00:00.000Z",
-      "isBase": true,
-      "isRelated": false,
-      "articles": [
-        "die"
-      ]
-    },
-    {
-      "id": "base_word_karte",
-      "lemma": "Karte",
-      "article": "die",
-      "translations": [
-        {
-          "text": "tarjeta",
-          "language": "es"
-        },
-        {
-          "text": "card",
-          "language": "en"
-        }
-      ],
-      "domains": [
-        "objects"
-      ],
-      "sets": [
-        "a1_core"
-      ],
-      "level": "A1",
-      "plural": {
-        "form": "Kartee",
-        "suffix": "e",
-        "umlaut": false,
-        "vowelChanges": []
-      },
-      "pronunciation": {
-        "syllables": [
-          "Kar",
-          "te"
-        ],
-        "stress": {
-          "primary": 1,
-          "secondary": []
-        },
-        "vowels": [
-          {
-            "grapheme": "a",
-            "start": 2,
-            "end": 2,
-            "syllable": 1,
-            "quantity": "short"
-          },
-          {
-            "grapheme": "e",
-            "start": 5,
-            "end": 5,
-            "syllable": 2,
-            "quantity": "short"
-          }
-        ],
-        "patterns": []
-      },
-      "notes": "",
-      "wordType": "noun",
-      "createdAt": "2026-05-18T00:00:00.000Z",
-      "isBase": true,
-      "isRelated": false,
-      "articles": [
-        "die"
-      ]
-    },
-    {
       "id": "word_153",
       "lemma": "Obst",
       "article": "das",
@@ -11061,6 +10669,10 @@
         {
           "text": "fruta",
           "language": "es"
+        },
+        {
+          "text": "fruit",
+          "language": "en"
         }
       ],
       "domains": [
@@ -11110,6 +10722,10 @@
         {
           "text": "manzana",
           "language": "es"
+        },
+        {
+          "text": "apple",
+          "language": "en"
         }
       ],
       "domains": [
@@ -11174,6 +10790,10 @@
         {
           "text": "plátano / banana",
           "language": "es"
+        },
+        {
+          "text": "banana",
+          "language": "en"
         }
       ],
       "domains": [
@@ -11239,6 +10859,10 @@
         {
           "text": "pera",
           "language": "es"
+        },
+        {
+          "text": "pear",
+          "language": "en"
         }
       ],
       "domains": [
@@ -11296,6 +10920,10 @@
         {
           "text": "verdura / verduras",
           "language": "es"
+        },
+        {
+          "text": "vegetables",
+          "language": "en"
         }
       ],
       "domains": [
@@ -11361,6 +10989,10 @@
         {
           "text": "pepino",
           "language": "es"
+        },
+        {
+          "text": "cucumber",
+          "language": "en"
         }
       ],
       "domains": [
@@ -11418,6 +11050,10 @@
         {
           "text": "patata",
           "language": "es"
+        },
+        {
+          "text": "potato",
+          "language": "en"
         }
       ],
       "domains": [
@@ -11483,6 +11119,10 @@
         {
           "text": "ensalada / lechuga",
           "language": "es"
+        },
+        {
+          "text": "salad; lettuce",
+          "language": "en"
         }
       ],
       "domains": [
@@ -11540,6 +11180,10 @@
         {
           "text": "tomate",
           "language": "es"
+        },
+        {
+          "text": "tomato",
+          "language": "en"
         }
       ],
       "domains": [
@@ -11605,6 +11249,10 @@
         {
           "text": "aceituna",
           "language": "es"
+        },
+        {
+          "text": "olive",
+          "language": "en"
         }
       ],
       "domains": [
@@ -11677,6 +11325,10 @@
         {
           "text": "cebolla",
           "language": "es"
+        },
+        {
+          "text": "onion",
+          "language": "en"
         }
       ],
       "domains": [
@@ -11753,6 +11405,10 @@
         {
           "text": "pan",
           "language": "es"
+        },
+        {
+          "text": "bread",
+          "language": "en"
         }
       ],
       "domains": [
@@ -11802,6 +11458,10 @@
         {
           "text": "panecillo",
           "language": "es"
+        },
+        {
+          "text": "bread roll",
+          "language": "en"
         }
       ],
       "domains": [
@@ -11848,12 +11508,6 @@
             "start": 5,
             "end": 6,
             "syllable": 1
-          },
-          {
-            "patternId": "h-long",
-            "start": 6,
-            "end": 6,
-            "syllable": 2
           }
         ]
       },
@@ -11872,6 +11526,10 @@
         {
           "text": "galleta",
           "language": "es"
+        },
+        {
+          "text": "biscuit; cookie",
+          "language": "en"
         }
       ],
       "domains": [
@@ -11921,6 +11579,10 @@
         {
           "text": "pastel / bizcocho",
           "language": "es"
+        },
+        {
+          "text": "cake",
+          "language": "en"
         }
       ],
       "domains": [
@@ -11967,12 +11629,6 @@
             "start": 3,
             "end": 4,
             "syllable": 2
-          },
-          {
-            "patternId": "h-long",
-            "start": 4,
-            "end": 4,
-            "syllable": 2
           }
         ]
       },
@@ -11991,6 +11647,10 @@
         {
           "text": "carne",
           "language": "es"
+        },
+        {
+          "text": "meat",
+          "language": "en"
         }
       ],
       "domains": [
@@ -12020,7 +11680,7 @@
             "start": 3,
             "end": 4,
             "syllable": 1,
-            "quantity": "short"
+            "quantity": "long"
           }
         ],
         "patterns": [
@@ -12059,6 +11719,10 @@
         {
           "text": "pollo",
           "language": "es"
+        },
+        {
+          "text": "chicken",
+          "language": "en"
         }
       ],
       "domains": [
@@ -12111,12 +11775,6 @@
             "start": 3,
             "end": 3,
             "syllable": 1
-          },
-          {
-            "patternId": "h-long",
-            "start": 6,
-            "end": 6,
-            "syllable": 2
           }
         ]
       },
@@ -12135,6 +11793,10 @@
         {
           "text": "jamón",
           "language": "es"
+        },
+        {
+          "text": "ham",
+          "language": "en"
         }
       ],
       "domains": [
@@ -12187,12 +11849,6 @@
             "start": 2,
             "end": 3,
             "syllable": 1
-          },
-          {
-            "patternId": "h-long",
-            "start": 3,
-            "end": 3,
-            "syllable": 1
           }
         ]
       },
@@ -12211,6 +11867,10 @@
         {
           "text": "salchicha / embutido",
           "language": "es"
+        },
+        {
+          "text": "sausage",
+          "language": "en"
         }
       ],
       "domains": [
@@ -12267,6 +11927,10 @@
         {
           "text": "salchichita",
           "language": "es"
+        },
+        {
+          "text": "small sausage",
+          "language": "en"
         }
       ],
       "domains": [
@@ -12319,12 +11983,6 @@
             "start": 1,
             "end": 1,
             "syllable": 1
-          },
-          {
-            "patternId": "h-long",
-            "start": 7,
-            "end": 7,
-            "syllable": 2
           }
         ]
       },
@@ -12343,6 +12001,10 @@
         {
           "text": "mantequilla",
           "language": "es"
+        },
+        {
+          "text": "butter",
+          "language": "en"
         }
       ],
       "domains": [
@@ -12400,6 +12062,10 @@
         {
           "text": "yogur",
           "language": "es"
+        },
+        {
+          "text": "yogurt",
+          "language": "en"
         }
       ],
       "domains": [
@@ -12446,12 +12112,6 @@
             "start": 1,
             "end": 1,
             "syllable": 1
-          },
-          {
-            "patternId": "h-long",
-            "start": 4,
-            "end": 4,
-            "syllable": 2
           }
         ]
       },
@@ -12470,6 +12130,10 @@
         {
           "text": "yogur",
           "language": "es"
+        },
+        {
+          "text": "yogurt",
+          "language": "en"
         }
       ],
       "domains": [
@@ -12516,12 +12180,6 @@
             "start": 1,
             "end": 1,
             "syllable": 1
-          },
-          {
-            "patternId": "h-long",
-            "start": 4,
-            "end": 4,
-            "syllable": 2
           }
         ]
       },
@@ -12540,6 +12198,10 @@
         {
           "text": "queso",
           "language": "es"
+        },
+        {
+          "text": "cheese",
+          "language": "en"
         }
       ],
       "domains": [
@@ -12597,6 +12259,10 @@
         {
           "text": "leche",
           "language": "es"
+        },
+        {
+          "text": "milk",
+          "language": "en"
         }
       ],
       "domains": [
@@ -12653,6 +12319,10 @@
         {
           "text": "nata / crema de leche",
           "language": "es"
+        },
+        {
+          "text": "cream",
+          "language": "en"
         }
       ],
       "domains": [
@@ -12717,6 +12387,10 @@
         {
           "text": "pimienta",
           "language": "es"
+        },
+        {
+          "text": "pepper",
+          "language": "en"
         }
       ],
       "domains": [
@@ -12781,6 +12455,10 @@
         {
           "text": "sal",
           "language": "es"
+        },
+        {
+          "text": "salt",
+          "language": "en"
         }
       ],
       "domains": [
@@ -12837,6 +12515,10 @@
         {
           "text": "azúcar",
           "language": "es"
+        },
+        {
+          "text": "sugar",
+          "language": "en"
         }
       ],
       "domains": [
@@ -12901,6 +12583,10 @@
         {
           "text": "vinagre",
           "language": "es"
+        },
+        {
+          "text": "vinegar",
+          "language": "en"
         }
       ],
       "domains": [
@@ -12965,6 +12651,10 @@
         {
           "text": "aceite",
           "language": "es"
+        },
+        {
+          "text": "oil",
+          "language": "en"
         }
       ],
       "domains": [
@@ -13014,6 +12704,10 @@
         {
           "text": "pasta / fideo",
           "language": "es"
+        },
+        {
+          "text": "noodle; pasta",
+          "language": "en"
         }
       ],
       "domains": [
@@ -13071,6 +12765,10 @@
         {
           "text": "arroz",
           "language": "es"
+        },
+        {
+          "text": "rice",
+          "language": "en"
         }
       ],
       "domains": [
@@ -13100,7 +12798,7 @@
             "start": 2,
             "end": 3,
             "syllable": 1,
-            "quantity": "short"
+            "quantity": "long"
           }
         ],
         "patterns": [
@@ -13127,6 +12825,10 @@
         {
           "text": "huevo",
           "language": "es"
+        },
+        {
+          "text": "egg",
+          "language": "en"
         }
       ],
       "domains": [
@@ -13156,7 +12858,7 @@
             "start": 1,
             "end": 2,
             "syllable": 1,
-            "quantity": "short"
+            "quantity": "long"
           }
         ],
         "patterns": [
@@ -13183,6 +12885,10 @@
         {
           "text": "pescado / pez",
           "language": "es"
+        },
+        {
+          "text": "fish",
+          "language": "en"
         }
       ],
       "domains": [
@@ -13245,6 +12951,10 @@
         {
           "text": "chocolate",
           "language": "es"
+        },
+        {
+          "text": "chocolate",
+          "language": "en"
         }
       ],
       "domains": [
@@ -13313,12 +13023,6 @@
             "start": 2,
             "end": 3,
             "syllable": 1
-          },
-          {
-            "patternId": "h-long",
-            "start": 3,
-            "end": 3,
-            "syllable": 1
           }
         ]
       },
@@ -13337,6 +13041,10 @@
         {
           "text": "mermelada",
           "language": "es"
+        },
+        {
+          "text": "jam",
+          "language": "en"
         }
       ],
       "domains": [
@@ -13410,6 +13118,10 @@
         {
           "text": "muesli",
           "language": "es"
+        },
+        {
+          "text": "muesli",
+          "language": "en"
         }
       ],
       "domains": [
@@ -13467,6 +13179,10 @@
         {
           "text": "bebida",
           "language": "es"
+        },
+        {
+          "text": "drink; beverage",
+          "language": "en"
         }
       ],
       "domains": [
@@ -13524,6 +13240,10 @@
         {
           "text": "agua",
           "language": "es"
+        },
+        {
+          "text": "water",
+          "language": "en"
         }
       ],
       "domains": [
@@ -13594,6 +13314,10 @@
         {
           "text": "zumo",
           "language": "es"
+        },
+        {
+          "text": "juice",
+          "language": "en"
         }
       ],
       "domains": [
@@ -13643,6 +13367,10 @@
         {
           "text": "limonada / refresco",
           "language": "es"
+        },
+        {
+          "text": "lemonade; soft drink",
+          "language": "en"
         }
       ],
       "domains": [
@@ -13716,6 +13444,10 @@
         {
           "text": "cola",
           "language": "es"
+        },
+        {
+          "text": "cola",
+          "language": "en"
         }
       ],
       "domains": [
@@ -13773,6 +13505,10 @@
         {
           "text": "café",
           "language": "es"
+        },
+        {
+          "text": "coffee",
+          "language": "en"
         }
       ],
       "domains": [
@@ -13830,6 +13566,10 @@
         {
           "text": "té",
           "language": "es"
+        },
+        {
+          "text": "tea",
+          "language": "en"
         }
       ],
       "domains": [
@@ -13879,6 +13619,10 @@
         {
           "text": "panadería",
           "language": "es"
+        },
+        {
+          "text": "bakery",
+          "language": "en"
         }
       ],
       "domains": [
@@ -13924,7 +13668,7 @@
             "start": 7,
             "end": 8,
             "syllable": 3,
-            "quantity": "short"
+            "quantity": "long"
           }
         ],
         "patterns": [
@@ -13951,6 +13695,10 @@
         {
           "text": "mercado",
           "language": "es"
+        },
+        {
+          "text": "market",
+          "language": "en"
         }
       ],
       "domains": [
@@ -14000,6 +13748,10 @@
         {
           "text": "carnicería",
           "language": "es"
+        },
+        {
+          "text": "butcher shop",
+          "language": "en"
         }
       ],
       "domains": [
@@ -14045,7 +13797,7 @@
             "start": 8,
             "end": 9,
             "syllable": 3,
-            "quantity": "short"
+            "quantity": "long"
           }
         ],
         "patterns": [
@@ -14078,6 +13830,10 @@
         {
           "text": "supermercado",
           "language": "es"
+        },
+        {
+          "text": "supermarket",
+          "language": "en"
         }
       ],
       "domains": [
@@ -14143,6 +13899,10 @@
         {
           "text": "paquete / envase",
           "language": "es"
+        },
+        {
+          "text": "packet; package",
+          "language": "en"
         }
       ],
       "domains": [
@@ -14200,6 +13960,10 @@
         {
           "text": "vaso / tarrina",
           "language": "es"
+        },
+        {
+          "text": "cup; beaker",
+          "language": "en"
         }
       ],
       "domains": [
@@ -14246,12 +14010,6 @@
             "start": 3,
             "end": 4,
             "syllable": 2
-          },
-          {
-            "patternId": "h-long",
-            "start": 4,
-            "end": 4,
-            "syllable": 2
           }
         ]
       },
@@ -14270,6 +14028,10 @@
         {
           "text": "lata",
           "language": "es"
+        },
+        {
+          "text": "can; tin",
+          "language": "en"
         }
       ],
       "domains": [
@@ -14327,6 +14089,10 @@
         {
           "text": "trozo / pieza",
           "language": "es"
+        },
+        {
+          "text": "piece",
+          "language": "en"
         }
       ],
       "domains": [
@@ -14383,6 +14149,10 @@
         {
           "text": "bolsa (de papel/plástico)",
           "language": "es"
+        },
+        {
+          "text": "bag",
+          "language": "en"
         }
       ],
       "domains": [
@@ -14440,6 +14210,10 @@
         {
           "text": "gramo",
           "language": "es"
+        },
+        {
+          "text": "gram",
+          "language": "en"
         }
       ],
       "domains": [
@@ -14489,6 +14263,10 @@
         {
           "text": "kilogramo",
           "language": "es"
+        },
+        {
+          "text": "kilogram",
+          "language": "en"
         }
       ],
       "domains": [
@@ -14554,6 +14332,10 @@
         {
           "text": "litro",
           "language": "es"
+        },
+        {
+          "text": "liter",
+          "language": "en"
         }
       ],
       "domains": [
@@ -14611,6 +14393,10 @@
         {
           "text": "plato / comida preparada",
           "language": "es"
+        },
+        {
+          "text": "dish; meal",
+          "language": "en"
         }
       ],
       "domains": [
@@ -14657,12 +14443,6 @@
             "start": 5,
             "end": 6,
             "syllable": 2
-          },
-          {
-            "patternId": "h-long",
-            "start": 6,
-            "end": 6,
-            "syllable": 2
           }
         ]
       },
@@ -14681,6 +14461,10 @@
         {
           "text": "sopa",
           "language": "es"
+        },
+        {
+          "text": "soup",
+          "language": "en"
         }
       ],
       "domains": [
@@ -14738,6 +14522,10 @@
         {
           "text": "pizza",
           "language": "es"
+        },
+        {
+          "text": "pizza",
+          "language": "en"
         }
       ],
       "domains": [
@@ -14808,6 +14596,10 @@
         {
           "text": "patatas fritas",
           "language": "es"
+        },
+        {
+          "text": "French fries",
+          "language": "en"
         }
       ],
       "domains": [
@@ -14881,6 +14673,10 @@
         {
           "text": "carrito de la compra",
           "language": "es"
+        },
+        {
+          "text": "shopping cart",
+          "language": "en"
         }
       ],
       "domains": [
@@ -14913,14 +14709,14 @@
             "start": 1,
             "end": 2,
             "syllable": 1,
-            "quantity": "short"
+            "quantity": "long"
           },
           {
             "grapheme": "au",
             "start": 5,
             "end": 6,
             "syllable": 2,
-            "quantity": "short"
+            "quantity": "long"
           },
           {
             "grapheme": "a",
@@ -14973,6 +14769,10 @@
         {
           "text": "comprar",
           "language": "es"
+        },
+        {
+          "text": "to buy",
+          "language": "en"
         }
       ],
       "domains": [
@@ -15003,7 +14803,7 @@
             "start": 2,
             "end": 3,
             "syllable": 1,
-            "quantity": "short"
+            "quantity": "long"
           },
           {
             "grapheme": "e",
@@ -15037,6 +14837,10 @@
         {
           "text": "hacer la compra / ir de compras",
           "language": "es"
+        },
+        {
+          "text": "to shop; to do the grocery shopping",
+          "language": "en"
         }
       ],
       "domains": [
@@ -15068,14 +14872,14 @@
             "start": 1,
             "end": 2,
             "syllable": 1,
-            "quantity": "short"
+            "quantity": "long"
           },
           {
             "grapheme": "au",
             "start": 5,
             "end": 6,
             "syllable": 2,
-            "quantity": "short"
+            "quantity": "long"
           },
           {
             "grapheme": "e",
@@ -15115,6 +14919,10 @@
         {
           "text": "necesitar",
           "language": "es"
+        },
+        {
+          "text": "to need",
+          "language": "en"
         }
       ],
       "domains": [
@@ -15145,7 +14953,7 @@
             "start": 3,
             "end": 4,
             "syllable": 1,
-            "quantity": "short"
+            "quantity": "long"
           },
           {
             "grapheme": "e",
@@ -15167,12 +14975,6 @@
             "start": 3,
             "end": 4,
             "syllable": 1
-          },
-          {
-            "patternId": "h-long",
-            "start": 6,
-            "end": 6,
-            "syllable": 2
           }
         ]
       },
@@ -15191,6 +14993,10 @@
         {
           "text": "querer / gustaría (forma cortés)",
           "language": "es"
+        },
+        {
+          "text": "would like (polite request)",
+          "language": "en"
         }
       ],
       "domains": [
@@ -15237,12 +15043,6 @@
             "start": 3,
             "end": 4,
             "syllable": 1
-          },
-          {
-            "patternId": "h-long",
-            "start": 4,
-            "end": 4,
-            "syllable": 1
           }
         ]
       },
@@ -15261,6 +15061,10 @@
         {
           "text": "encontrar",
           "language": "es"
+        },
+        {
+          "text": "to find",
+          "language": "en"
         }
       ],
       "domains": [
@@ -15318,6 +15122,10 @@
         {
           "text": "costar",
           "language": "es"
+        },
+        {
+          "text": "to cost",
+          "language": "en"
         }
       ],
       "domains": [
@@ -15375,6 +15183,10 @@
         {
           "text": "cambiar / cambiar dinero",
           "language": "es"
+        },
+        {
+          "text": "to change; to exchange money",
+          "language": "en"
         }
       ],
       "domains": [
@@ -15427,12 +15239,6 @@
             "start": 1,
             "end": 1,
             "syllable": 1
-          },
-          {
-            "patternId": "h-long",
-            "start": 4,
-            "end": 4,
-            "syllable": 1
           }
         ]
       },
@@ -15451,6 +15257,10 @@
         {
           "text": "vender",
           "language": "es"
+        },
+        {
+          "text": "to sell",
+          "language": "en"
         }
       ],
       "domains": [
@@ -15489,7 +15299,7 @@
             "start": 5,
             "end": 6,
             "syllable": 2,
-            "quantity": "short"
+            "quantity": "long"
           },
           {
             "grapheme": "e",
@@ -15529,6 +15339,10 @@
         {
           "text": "comer",
           "language": "es"
+        },
+        {
+          "text": "to eat",
+          "language": "en"
         }
       ],
       "domains": [
@@ -15593,6 +15407,10 @@
         {
           "text": "beber",
           "language": "es"
+        },
+        {
+          "text": "to drink",
+          "language": "en"
         }
       ],
       "domains": [
@@ -15650,6 +15468,10 @@
         {
           "text": "listo / terminado",
           "language": "es"
+        },
+        {
+          "text": "ready; finished",
+          "language": "en"
         }
       ],
       "domains": [
@@ -15707,6 +15529,10 @@
         {
           "text": "gustar",
           "language": "es"
+        },
+        {
+          "text": "to like",
+          "language": "en"
         }
       ],
       "domains": [
@@ -15764,6 +15590,10 @@
         {
           "text": "tomar / coger",
           "language": "es"
+        },
+        {
+          "text": "to take",
+          "language": "en"
         }
       ],
       "domains": [
@@ -15828,6 +15658,10 @@
         {
           "text": "saber / tener sabor",
           "language": "es"
+        },
+        {
+          "text": "to taste",
+          "language": "en"
         }
       ],
       "domains": [
@@ -15880,12 +15714,6 @@
             "start": 2,
             "end": 3,
             "syllable": 1
-          },
-          {
-            "patternId": "h-long",
-            "start": 3,
-            "end": 3,
-            "syllable": 1
           }
         ]
       },
@@ -15904,6 +15732,10 @@
         {
           "text": "rico / delicioso",
           "language": "es"
+        },
+        {
+          "text": "delicious",
+          "language": "en"
         }
       ],
       "domains": [
@@ -15961,6 +15793,10 @@
         {
           "text": "dulce",
           "language": "es"
+        },
+        {
+          "text": "sweet",
+          "language": "en"
         }
       ],
       "domains": [
@@ -16017,6 +15853,10 @@
         {
           "text": "fresco",
           "language": "es"
+        },
+        {
+          "text": "fresh",
+          "language": "en"
         }
       ],
       "domains": [
@@ -16079,6 +15919,10 @@
         {
           "text": "probar",
           "language": "es"
+        },
+        {
+          "text": "to try",
+          "language": "en"
         }
       ],
       "domains": [
@@ -16151,6 +15995,10 @@
         {
           "text": "lavar",
           "language": "es"
+        },
+        {
+          "text": "to wash",
+          "language": "en"
         }
       ],
       "domains": [
@@ -16209,12 +16057,6 @@
             "start": 1,
             "end": 1,
             "syllable": 1
-          },
-          {
-            "patternId": "h-long",
-            "start": 5,
-            "end": 5,
-            "syllable": 2
           }
         ]
       },
@@ -16233,6 +16075,10 @@
         {
           "text": "cortar",
           "language": "es"
+        },
+        {
+          "text": "to cut",
+          "language": "en"
         }
       ],
       "domains": [
@@ -16263,7 +16109,7 @@
             "start": 5,
             "end": 6,
             "syllable": 1,
-            "quantity": "short"
+            "quantity": "long"
           },
           {
             "grapheme": "e",
@@ -16291,12 +16137,6 @@
             "start": 5,
             "end": 6,
             "syllable": 1
-          },
-          {
-            "patternId": "h-long",
-            "start": 3,
-            "end": 3,
-            "syllable": 1
           }
         ]
       },
@@ -16315,6 +16155,10 @@
         {
           "text": "asar a la parrilla",
           "language": "es"
+        },
+        {
+          "text": "to grill",
+          "language": "en"
         }
       ],
       "domains": [
@@ -16372,6 +16216,10 @@
         {
           "text": "¡Que aproveche!",
           "language": "es"
+        },
+        {
+          "text": "Enjoy your meal!",
+          "language": "en"
         }
       ],
       "domains": [
@@ -16453,6 +16301,10 @@
         {
           "text": "Gracias, igualmente.",
           "language": "es"
+        },
+        {
+          "text": "Thanks, likewise.",
+          "language": "en"
         }
       ],
       "domains": [
@@ -16499,7 +16351,7 @@
             "start": 10,
             "end": 11,
             "syllable": 3,
-            "quantity": "short"
+            "quantity": "long"
           },
           {
             "grapheme": "a",
@@ -16521,12 +16373,6 @@
             "start": 10,
             "end": 11,
             "syllable": 3
-          },
-          {
-            "patternId": "h-long",
-            "start": 13,
-            "end": 13,
-            "syllable": 3
           }
         ]
       },
@@ -16545,6 +16391,10 @@
         {
           "text": "¿Cuánto cuesta eso?",
           "language": "es"
+        },
+        {
+          "text": "How much does that cost?",
+          "language": "en"
         }
       ],
       "domains": [
@@ -16651,6 +16501,10 @@
         {
           "text": "¿Cuánto cuesta ...?",
           "language": "es"
+        },
+        {
+          "text": "How much does ... cost?",
+          "language": "en"
         }
       ],
       "domains": [
@@ -16724,6 +16578,10 @@
         {
           "text": "Son ... euros, por favor.",
           "language": "es"
+        },
+        {
+          "text": "That comes to ... euros, please.",
+          "language": "en"
         }
       ],
       "domains": [
@@ -16773,7 +16631,7 @@
             "start": 15,
             "end": 16,
             "syllable": 4,
-            "quantity": "short"
+            "quantity": "long"
           },
           {
             "grapheme": "o",
@@ -16809,12 +16667,6 @@
             "start": 15,
             "end": 16,
             "syllable": 4
-          },
-          {
-            "patternId": "h-long",
-            "start": 8,
-            "end": 8,
-            "syllable": 2
           }
         ]
       },
@@ -16833,6 +16685,10 @@
         {
           "text": "Perdone, ¿dónde encuentro ...?",
           "language": "es"
+        },
+        {
+          "text": "Excuse me, where can I find ...?",
+          "language": "en"
         }
       ],
       "domains": [
@@ -16952,18 +16808,6 @@
             "start": 17,
             "end": 17,
             "syllable": 5
-          },
-          {
-            "patternId": "h-long",
-            "start": 6,
-            "end": 6,
-            "syllable": 2
-          },
-          {
-            "patternId": "h-long",
-            "start": 28,
-            "end": 28,
-            "syllable": 8
           }
         ]
       },
@@ -16982,6 +16826,10 @@
         {
           "text": "¿Dónde hay ...?",
           "language": "es"
+        },
+        {
+          "text": "Where can I get ...?",
+          "language": "en"
         }
       ],
       "domains": [
@@ -17055,6 +16903,10 @@
         {
           "text": "¿Puede cambiarme dinero, por favor?",
           "language": "es"
+        },
+        {
+          "text": "Could you change this, please?",
+          "language": "en"
         }
       ],
       "domains": [
@@ -17153,12 +17005,6 @@
             "start": 12,
             "end": 12,
             "syllable": 4
-          },
-          {
-            "patternId": "h-long",
-            "start": 15,
-            "end": 15,
-            "syllable": 4
           }
         ]
       },
@@ -17177,6 +17023,10 @@
         {
           "text": "¿Está rico? / ¿Qué tal sabe?",
           "language": "es"
+        },
+        {
+          "text": "How does it taste?",
+          "language": "en"
         }
       ],
       "domains": [
@@ -17221,12 +17071,6 @@
             "start": 2,
             "end": 3,
             "syllable": 1
-          },
-          {
-            "patternId": "h-long",
-            "start": 3,
-            "end": 3,
-            "syllable": 1
           }
         ]
       },
@@ -17245,6 +17089,10 @@
         {
           "text": "La comida estará lista enseguida.",
           "language": "es"
+        },
+        {
+          "text": "The food will be ready soon.",
+          "language": "en"
         }
       ],
       "domains": [
@@ -17308,7 +17156,7 @@
             "start": 17,
             "end": 18,
             "syllable": 5,
-            "quantity": "short"
+            "quantity": "long"
           },
           {
             "grapheme": "e",
@@ -17343,12 +17191,6 @@
             "start": 6,
             "end": 7,
             "syllable": 2
-          },
-          {
-            "patternId": "h-long",
-            "start": 20,
-            "end": 20,
-            "syllable": 5
           }
         ]
       },
@@ -17367,6 +17209,10 @@
         {
           "text": "¿Cómo se dice ... en alemán?",
           "language": "es"
+        },
+        {
+          "text": "How do you say ... in German?",
+          "language": "en"
         }
       ],
       "domains": [
@@ -17422,14 +17268,14 @@
             "start": 18,
             "end": 19,
             "syllable": 5,
-            "quantity": "short"
+            "quantity": "long"
           },
           {
             "grapheme": "eu",
             "start": 23,
             "end": 24,
             "syllable": 6,
-            "quantity": "short"
+            "quantity": "long"
           }
         ],
         "patterns": [
@@ -17474,12 +17320,6 @@
             "start": 1,
             "end": 1,
             "syllable": 1
-          },
-          {
-            "patternId": "h-long",
-            "start": 28,
-            "end": 28,
-            "syllable": 6
           }
         ]
       },
@@ -17498,6 +17338,10 @@
         {
           "text": "¿Qué significa ... en alemán?",
           "language": "es"
+        },
+        {
+          "text": "What does ... mean in German?",
+          "language": "en"
         }
       ],
       "domains": [
@@ -17538,21 +17382,21 @@
             "start": 6,
             "end": 7,
             "syllable": 2,
-            "quantity": "short"
+            "quantity": "long"
           },
           {
             "grapheme": "au",
             "start": 15,
             "end": 16,
             "syllable": 4,
-            "quantity": "short"
+            "quantity": "long"
           },
           {
             "grapheme": "eu",
             "start": 20,
             "end": 21,
             "syllable": 5,
-            "quantity": "short"
+            "quantity": "long"
           }
         ],
         "patterns": [
@@ -17603,18 +17447,6 @@
             "start": 1,
             "end": 1,
             "syllable": 1
-          },
-          {
-            "patternId": "h-long",
-            "start": 5,
-            "end": 5,
-            "syllable": 2
-          },
-          {
-            "patternId": "h-long",
-            "start": 25,
-            "end": 25,
-            "syllable": 5
           }
         ]
       },
@@ -17633,6 +17465,10 @@
         {
           "text": "juntos / en total",
           "language": "es"
+        },
+        {
+          "text": "together",
+          "language": "en"
         }
       ],
       "domains": [
@@ -17691,7 +17527,7 @@
         ]
       },
       "notes": "",
-      "wordType": "adjective",
+      "wordType": "phrase",
       "createdAt": "2026-11-08T00:00:00.000Z",
       "isBase": false,
       "isRelated": false,
@@ -17705,6 +17541,10 @@
         {
           "text": "todavía / más / otro (según contexto)",
           "language": "es"
+        },
+        {
+          "text": "still; more; another",
+          "language": "en"
         }
       ],
       "domains": [
@@ -17747,7 +17587,7 @@
         ]
       },
       "notes": "",
-      "wordType": "adjective",
+      "wordType": "phrase",
       "createdAt": "2026-11-08T00:00:00.000Z",
       "isBase": false,
       "isRelated": false,
@@ -17761,6 +17601,10 @@
         {
           "text": "poco",
           "language": "es"
+        },
+        {
+          "text": "little; not much",
+          "language": "en"
         }
       ],
       "domains": [
@@ -17825,6 +17669,10 @@
         {
           "text": "quizá / quizás",
           "language": "es"
+        },
+        {
+          "text": "perhaps; maybe",
+          "language": "en"
         }
       ],
       "domains": [
@@ -17862,7 +17710,7 @@
             "start": 6,
             "end": 7,
             "syllable": 2,
-            "quantity": "short"
+            "quantity": "long"
           }
         ],
         "patterns": [
@@ -17889,17 +17737,11 @@
             "start": 1,
             "end": 1,
             "syllable": 1
-          },
-          {
-            "patternId": "h-long",
-            "start": 9,
-            "end": 9,
-            "syllable": 2
           }
         ]
       },
       "notes": "",
-      "wordType": "adjective",
+      "wordType": "phrase",
       "createdAt": "2026-11-08T00:00:00.000Z",
       "isBase": false,
       "isRelated": false,
@@ -17913,6 +17755,10 @@
         {
           "text": "importante",
           "language": "es"
+        },
+        {
+          "text": "important",
+          "language": "en"
         }
       ],
       "domains": [
@@ -17965,12 +17811,6 @@
             "start": 1,
             "end": 1,
             "syllable": 1
-          },
-          {
-            "patternId": "h-long",
-            "start": 4,
-            "end": 4,
-            "syllable": 1
           }
         ]
       },
@@ -17989,6 +17829,10 @@
         {
           "text": "caro",
           "language": "es"
+        },
+        {
+          "text": "expensive",
+          "language": "en"
         }
       ],
       "domains": [
@@ -18045,6 +17889,10 @@
         {
           "text": "agradable / amable",
           "language": "es"
+        },
+        {
+          "text": "nice; kind",
+          "language": "en"
         }
       ],
       "domains": [
@@ -18094,6 +17942,10 @@
         {
           "text": "saludable",
           "language": "es"
+        },
+        {
+          "text": "healthy",
+          "language": "en"
         }
       ],
       "domains": [
@@ -18151,6 +18003,10 @@
         {
           "text": "la invitación",
           "language": "es"
+        },
+        {
+          "text": "invitation",
+          "language": "en"
         }
       ],
       "domains": [
@@ -18182,7 +18038,7 @@
             "start": 1,
             "end": 2,
             "syllable": 1,
-            "quantity": "short"
+            "quantity": "long"
           },
           {
             "grapheme": "a",
@@ -18223,6 +18079,10 @@
         {
           "text": "la cantina / comedor",
           "language": "es"
+        },
+        {
+          "text": "canteen; cafeteria",
+          "language": "en"
         }
       ],
       "domains": [
@@ -18288,6 +18148,10 @@
         {
           "text": "el precio",
           "language": "es"
+        },
+        {
+          "text": "price",
+          "language": "en"
         }
       ],
       "domains": [
@@ -18317,7 +18181,7 @@
             "start": 3,
             "end": 4,
             "syllable": 1,
-            "quantity": "short"
+            "quantity": "long"
           }
         ],
         "patterns": [
@@ -18344,6 +18208,10 @@
         {
           "text": "el recibo de caja",
           "language": "es"
+        },
+        {
+          "text": "receipt",
+          "language": "en"
         }
       ],
       "domains": [
@@ -18430,6 +18298,10 @@
         {
           "text": "el desayuno",
           "language": "es"
+        },
+        {
+          "text": "breakfast",
+          "language": "en"
         }
       ],
       "domains": [
@@ -18494,6 +18366,10 @@
         {
           "text": "la comida / almuerzo",
           "language": "es"
+        },
+        {
+          "text": "lunch",
+          "language": "en"
         }
       ],
       "domains": [
@@ -18574,6 +18450,10 @@
         {
           "text": "la cena",
           "language": "es"
+        },
+        {
+          "text": "dinner",
+          "language": "en"
         }
       ],
       "domains": [
@@ -18654,6 +18534,10 @@
         {
           "text": "desayunar",
           "language": "es"
+        },
+        {
+          "text": "to have breakfast",
+          "language": "en"
         }
       ],
       "domains": [
@@ -18726,6 +18610,10 @@
         {
           "text": "el mediodía",
           "language": "es"
+        },
+        {
+          "text": "noon; midday",
+          "language": "en"
         }
       ],
       "domains": [
@@ -18783,6 +18671,10 @@
         {
           "text": "la tarde",
           "language": "es"
+        },
+        {
+          "text": "afternoon",
+          "language": "en"
         }
       ],
       "domains": [
@@ -18837,12 +18729,6 @@
             "start": 3,
             "end": 4,
             "syllable": 1
-          },
-          {
-            "patternId": "h-long",
-            "start": 4,
-            "end": 4,
-            "syllable": 1
           }
         ]
       },
@@ -18861,6 +18747,10 @@
         {
           "text": "la tarde-noche",
           "language": "es"
+        },
+        {
+          "text": "evening",
+          "language": "en"
         }
       ],
       "domains": [
@@ -18918,6 +18808,10 @@
         {
           "text": "la noche",
           "language": "es"
+        },
+        {
+          "text": "night",
+          "language": "en"
         }
       ],
       "domains": [
@@ -18956,12 +18850,6 @@
             "start": 3,
             "end": 4,
             "syllable": 1
-          },
-          {
-            "patternId": "h-long",
-            "start": 4,
-            "end": 4,
-            "syllable": 1
           }
         ]
       },
@@ -18980,6 +18868,10 @@
         {
           "text": "por la mañana",
           "language": "es"
+        },
+        {
+          "text": "in the morning; mornings",
+          "language": "en"
         }
       ],
       "domains": [
@@ -19023,7 +18915,7 @@
         "patterns": []
       },
       "notes": "",
-      "wordType": "adjective",
+      "wordType": "phrase",
       "createdAt": "2026-11-08T00:00:00.000Z",
       "isBase": false,
       "isRelated": false,
@@ -19037,6 +18929,10 @@
         {
           "text": "al mediodía",
           "language": "es"
+        },
+        {
+          "text": "at noon; midday",
+          "language": "en"
         }
       ],
       "domains": [
@@ -19080,7 +18976,7 @@
         "patterns": []
       },
       "notes": "",
-      "wordType": "adjective",
+      "wordType": "phrase",
       "createdAt": "2026-11-08T00:00:00.000Z",
       "isBase": false,
       "isRelated": false,
@@ -19094,6 +18990,10 @@
         {
           "text": "por la tarde",
           "language": "es"
+        },
+        {
+          "text": "in the afternoon; afternoons",
+          "language": "en"
         }
       ],
       "domains": [
@@ -19148,17 +19048,11 @@
             "start": 3,
             "end": 4,
             "syllable": 1
-          },
-          {
-            "patternId": "h-long",
-            "start": 4,
-            "end": 4,
-            "syllable": 1
           }
         ]
       },
       "notes": "",
-      "wordType": "adjective",
+      "wordType": "phrase",
       "createdAt": "2026-11-08T00:00:00.000Z",
       "isBase": false,
       "isRelated": false,
@@ -19172,6 +19066,10 @@
         {
           "text": "por la tarde-noche",
           "language": "es"
+        },
+        {
+          "text": "in the evening; evenings",
+          "language": "en"
         }
       ],
       "domains": [
@@ -19215,7 +19113,7 @@
         "patterns": []
       },
       "notes": "",
-      "wordType": "adjective",
+      "wordType": "phrase",
       "createdAt": "2026-11-08T00:00:00.000Z",
       "isBase": false,
       "isRelated": false,
@@ -19229,6 +19127,10 @@
         {
           "text": "por la noche",
           "language": "es"
+        },
+        {
+          "text": "at night",
+          "language": "en"
         }
       ],
       "domains": [
@@ -19267,17 +19169,11 @@
             "start": 3,
             "end": 4,
             "syllable": 1
-          },
-          {
-            "patternId": "h-long",
-            "start": 4,
-            "end": 4,
-            "syllable": 1
           }
         ]
       },
       "notes": "",
-      "wordType": "adjective",
+      "wordType": "phrase",
       "createdAt": "2026-11-08T00:00:00.000Z",
       "isBase": false,
       "isRelated": false,
@@ -19286,11 +19182,15 @@
     {
       "id": "word_273",
       "lemma": "Januar",
-      "article": null,
+      "article": "der",
       "translations": [
         {
           "text": "enero",
           "language": "es"
+        },
+        {
+          "text": "January",
+          "language": "en"
         }
       ],
       "domains": [
@@ -19350,11 +19250,15 @@
     {
       "id": "word_274",
       "lemma": "Februar",
-      "article": null,
+      "article": "der",
       "translations": [
         {
           "text": "febrero",
           "language": "es"
+        },
+        {
+          "text": "February",
+          "language": "en"
         }
       ],
       "domains": [
@@ -19407,11 +19311,15 @@
     {
       "id": "word_275",
       "lemma": "März",
-      "article": null,
+      "article": "der",
       "translations": [
         {
           "text": "marzo",
           "language": "es"
+        },
+        {
+          "text": "March",
+          "language": "en"
         }
       ],
       "domains": [
@@ -19463,11 +19371,15 @@
     {
       "id": "word_276",
       "lemma": "April",
-      "article": null,
+      "article": "der",
       "translations": [
         {
           "text": "abril",
           "language": "es"
+        },
+        {
+          "text": "April",
+          "language": "en"
         }
       ],
       "domains": [
@@ -19520,11 +19432,15 @@
     {
       "id": "word_277",
       "lemma": "Mai",
-      "article": null,
+      "article": "der",
       "translations": [
         {
           "text": "mayo",
           "language": "es"
+        },
+        {
+          "text": "May",
+          "language": "en"
         }
       ],
       "domains": [
@@ -19569,11 +19485,15 @@
     {
       "id": "word_278",
       "lemma": "Juni",
-      "article": null,
+      "article": "der",
       "translations": [
         {
           "text": "junio",
           "language": "es"
+        },
+        {
+          "text": "June",
+          "language": "en"
         }
       ],
       "domains": [
@@ -19633,11 +19553,15 @@
     {
       "id": "word_279",
       "lemma": "Juli",
-      "article": null,
+      "article": "der",
       "translations": [
         {
           "text": "julio",
           "language": "es"
+        },
+        {
+          "text": "July",
+          "language": "en"
         }
       ],
       "domains": [
@@ -19697,11 +19621,15 @@
     {
       "id": "word_280",
       "lemma": "August",
-      "article": null,
+      "article": "der",
       "translations": [
         {
           "text": "agosto",
           "language": "es"
+        },
+        {
+          "text": "August",
+          "language": "en"
         }
       ],
       "domains": [
@@ -19732,7 +19660,7 @@
             "start": 1,
             "end": 2,
             "syllable": 1,
-            "quantity": "short"
+            "quantity": "long"
           },
           {
             "grapheme": "u",
@@ -19761,11 +19689,15 @@
     {
       "id": "word_281",
       "lemma": "September",
-      "article": null,
+      "article": "der",
       "translations": [
         {
           "text": "septiembre",
           "language": "es"
+        },
+        {
+          "text": "September",
+          "language": "en"
         }
       ],
       "domains": [
@@ -19826,11 +19758,15 @@
     {
       "id": "word_282",
       "lemma": "Oktober",
-      "article": null,
+      "article": "der",
       "translations": [
         {
           "text": "octubre",
           "language": "es"
+        },
+        {
+          "text": "October",
+          "language": "en"
         }
       ],
       "domains": [
@@ -19891,11 +19827,15 @@
     {
       "id": "word_283",
       "lemma": "November",
-      "article": null,
+      "article": "der",
       "translations": [
         {
           "text": "noviembre",
           "language": "es"
+        },
+        {
+          "text": "November",
+          "language": "en"
         }
       ],
       "domains": [
@@ -19963,11 +19903,15 @@
     {
       "id": "word_284",
       "lemma": "Dezember",
-      "article": null,
+      "article": "der",
       "translations": [
         {
           "text": "diciembre",
           "language": "es"
+        },
+        {
+          "text": "December",
+          "language": "en"
         }
       ],
       "domains": [
@@ -20040,6 +19984,10 @@
         {
           "text": "el cruce",
           "language": "es"
+        },
+        {
+          "text": "intersection",
+          "language": "en"
         }
       ],
       "domains": [
@@ -20070,7 +20018,7 @@
             "start": 3,
             "end": 4,
             "syllable": 1,
-            "quantity": "short"
+            "quantity": "long"
           },
           {
             "grapheme": "u",
@@ -20110,6 +20058,10 @@
         {
           "text": "el semáforo",
           "language": "es"
+        },
+        {
+          "text": "traffic light",
+          "language": "en"
         }
       ],
       "domains": [
@@ -20167,6 +20119,10 @@
         {
           "text": "la esquina",
           "language": "es"
+        },
+        {
+          "text": "corner",
+          "language": "en"
         }
       ],
       "domains": [
@@ -20224,6 +20180,10 @@
         {
           "text": "girar / doblar",
           "language": "es"
+        },
+        {
+          "text": "to turn",
+          "language": "en"
         }
       ],
       "domains": [
@@ -20296,6 +20256,10 @@
         {
           "text": "dar la vuelta",
           "language": "es"
+        },
+        {
+          "text": "to turn around",
+          "language": "en"
         }
       ],
       "domains": [
@@ -20360,6 +20324,10 @@
         {
           "text": "hasta",
           "language": "es"
+        },
+        {
+          "text": "until; as far as",
+          "language": "en"
         }
       ],
       "domains": [
@@ -20395,7 +20363,7 @@
         "patterns": []
       },
       "notes": "",
-      "wordType": "adjective",
+      "wordType": "phrase",
       "createdAt": "2026-11-08T00:00:00.000Z",
       "isBase": false,
       "isRelated": false,
@@ -20409,6 +20377,10 @@
         {
           "text": "por encima de / cruzando",
           "language": "es"
+        },
+        {
+          "text": "over; across",
+          "language": "en"
         }
       ],
       "domains": [
@@ -20452,7 +20424,7 @@
         "patterns": []
       },
       "notes": "",
-      "wordType": "adjective",
+      "wordType": "phrase",
       "createdAt": "2026-11-08T00:00:00.000Z",
       "isBase": false,
       "isRelated": false,
@@ -20466,6 +20438,10 @@
         {
           "text": "delante de / antes de",
           "language": "es"
+        },
+        {
+          "text": "in front of; before",
+          "language": "en"
         }
       ],
       "domains": [
@@ -20508,7 +20484,7 @@
         ]
       },
       "notes": "",
-      "wordType": "adjective",
+      "wordType": "phrase",
       "createdAt": "2026-11-08T00:00:00.000Z",
       "isBase": false,
       "isRelated": false,
@@ -20522,6 +20498,10 @@
         {
           "text": "detrás de",
           "language": "es"
+        },
+        {
+          "text": "behind",
+          "language": "en"
         }
       ],
       "domains": [
@@ -20565,7 +20545,7 @@
         "patterns": []
       },
       "notes": "",
-      "wordType": "adjective",
+      "wordType": "phrase",
       "createdAt": "2026-11-08T00:00:00.000Z",
       "isBase": false,
       "isRelated": false,
@@ -20579,6 +20559,10 @@
         {
           "text": "al lado de",
           "language": "es"
+        },
+        {
+          "text": "next to",
+          "language": "en"
         }
       ],
       "domains": [
@@ -20622,7 +20606,7 @@
         "patterns": []
       },
       "notes": "",
-      "wordType": "adjective",
+      "wordType": "phrase",
       "createdAt": "2026-11-08T00:00:00.000Z",
       "isBase": false,
       "isRelated": false,
@@ -20636,6 +20620,10 @@
         {
           "text": "entre",
           "language": "es"
+        },
+        {
+          "text": "between",
+          "language": "en"
         }
       ],
       "domains": [
@@ -20700,17 +20688,11 @@
             "start": 2,
             "end": 2,
             "syllable": 1
-          },
-          {
-            "patternId": "h-long",
-            "start": 6,
-            "end": 6,
-            "syllable": 2
           }
         ]
       },
       "notes": "",
-      "wordType": "adjective",
+      "wordType": "phrase",
       "createdAt": "2026-11-08T00:00:00.000Z",
       "isBase": false,
       "isRelated": false,
@@ -20724,6 +20706,10 @@
         {
           "text": "en el semáforo",
           "language": "es"
+        },
+        {
+          "text": "at the traffic light",
+          "language": "en"
         }
       ],
       "domains": [
@@ -20797,6 +20783,10 @@
         {
           "text": "en el cruce",
           "language": "es"
+        },
+        {
+          "text": "at the intersection",
+          "language": "en"
         }
       ],
       "domains": [
@@ -20843,7 +20833,7 @@
             "start": 10,
             "end": 11,
             "syllable": 3,
-            "quantity": "short"
+            "quantity": "long"
           },
           {
             "grapheme": "u",
@@ -20883,6 +20873,10 @@
         {
           "text": "siempre todo recto",
           "language": "es"
+        },
+        {
+          "text": "straight ahead",
+          "language": "en"
         }
       ],
       "domains": [
@@ -20971,6 +20965,10 @@
         {
           "text": "Después, a la izquierda.",
           "language": "es"
+        },
+        {
+          "text": "Then left.",
+          "language": "en"
         }
       ],
       "domains": [
@@ -21028,6 +21026,10 @@
         {
           "text": "Después, girar a la derecha.",
           "language": "es"
+        },
+        {
+          "text": "Then turn right.",
+          "language": "en"
         }
       ],
       "domains": [
@@ -21104,12 +21106,6 @@
             "start": 16,
             "end": 17,
             "syllable": 4
-          },
-          {
-            "patternId": "h-long",
-            "start": 9,
-            "end": 9,
-            "syllable": 2
           }
         ]
       },
@@ -21128,6 +21124,10 @@
         {
           "text": "Siga hasta el cruce.",
           "language": "es"
+        },
+        {
+          "text": "Go to the intersection.",
+          "language": "en"
         }
       ],
       "domains": [
@@ -21198,7 +21198,7 @@
             "start": 21,
             "end": 22,
             "syllable": 6,
-            "quantity": "short"
+            "quantity": "long"
           },
           {
             "grapheme": "u",
@@ -21256,6 +21256,10 @@
         {
           "text": "El destino es ...",
           "language": "es"
+        },
+        {
+          "text": "The destination is ...",
+          "language": "en"
         }
       ],
       "domains": [
@@ -21335,6 +21339,10 @@
         {
           "text": "el comienzo / punto de salida",
           "language": "es"
+        },
+        {
+          "text": "starting point",
+          "language": "en"
         }
       ],
       "domains": [
@@ -21391,6 +21399,10 @@
         {
           "text": "el destino / objetivo",
           "language": "es"
+        },
+        {
+          "text": "destination; goal",
+          "language": "en"
         }
       ],
       "domains": [
@@ -21444,6 +21456,1960 @@
       "isBase": false,
       "isRelated": false,
       "articles": []
+    },
+    {
+      "id": "word_305",
+      "lemma": "Moment",
+      "article": "der",
+      "translations": [
+        {
+          "text": "momento",
+          "language": "es"
+        },
+        {
+          "text": "moment",
+          "language": "en"
+        }
+      ],
+      "domains": [
+        "time"
+      ],
+      "sets": [
+        "a1_core"
+      ],
+      "level": "A1",
+      "plural": {
+        "form": "Momente",
+        "suffix": "e",
+        "umlaut": false,
+        "vowelChanges": []
+      },
+      "pronunciation": {
+        "syllables": [
+          "Mo",
+          "ment"
+        ],
+        "stress": {
+          "primary": 2,
+          "secondary": []
+        },
+        "vowels": [
+          {
+            "grapheme": "o",
+            "start": 2,
+            "end": 2,
+            "syllable": 1,
+            "quantity": "short"
+          },
+          {
+            "grapheme": "e",
+            "start": 4,
+            "end": 4,
+            "syllable": 2,
+            "quantity": "short"
+          }
+        ],
+        "patterns": []
+      },
+      "notes": "",
+      "wordType": "noun",
+      "createdAt": "2026-12-07T00:00:00.000Z"
+    },
+    {
+      "id": "word_306",
+      "lemma": "Nachricht",
+      "article": "die",
+      "translations": [
+        {
+          "text": "noticia; mensaje",
+          "language": "es"
+        },
+        {
+          "text": "news item; message",
+          "language": "en"
+        }
+      ],
+      "domains": [
+        "communication"
+      ],
+      "sets": [
+        "a1_core"
+      ],
+      "level": "A1",
+      "plural": {
+        "form": "Nachrichten",
+        "suffix": "en",
+        "umlaut": false,
+        "vowelChanges": []
+      },
+      "pronunciation": {
+        "syllables": [
+          "Nach",
+          "richt"
+        ],
+        "stress": {
+          "primary": 1,
+          "secondary": []
+        },
+        "vowels": [
+          {
+            "grapheme": "a",
+            "start": 2,
+            "end": 2,
+            "syllable": 1,
+            "quantity": "long"
+          },
+          {
+            "grapheme": "i",
+            "start": 6,
+            "end": 6,
+            "syllable": 2,
+            "quantity": "short"
+          }
+        ],
+        "patterns": [
+          {
+            "patternId": "ch-hard",
+            "start": 3,
+            "end": 4,
+            "syllable": 1
+          },
+          {
+            "patternId": "ch-soft",
+            "start": 7,
+            "end": 8,
+            "syllable": 2
+          }
+        ]
+      },
+      "notes": "",
+      "wordType": "noun",
+      "createdAt": "2026-12-07T00:00:00.000Z"
+    },
+    {
+      "id": "word_307",
+      "lemma": "Mensa",
+      "article": "die",
+      "translations": [
+        {
+          "text": "comedor universitario",
+          "language": "es"
+        },
+        {
+          "text": "university cafeteria",
+          "language": "en"
+        }
+      ],
+      "domains": [
+        "food"
+      ],
+      "sets": [
+        "a1_core"
+      ],
+      "level": "A1",
+      "plural": {
+        "form": "Mensen",
+        "suffix": "en",
+        "umlaut": false,
+        "vowelChanges": []
+      },
+      "pronunciation": {
+        "syllables": [
+          "Men",
+          "sa"
+        ],
+        "stress": {
+          "primary": 1,
+          "secondary": []
+        },
+        "vowels": [
+          {
+            "grapheme": "e",
+            "start": 2,
+            "end": 2,
+            "syllable": 1,
+            "quantity": "short"
+          },
+          {
+            "grapheme": "a",
+            "start": 5,
+            "end": 5,
+            "syllable": 2,
+            "quantity": "short"
+          }
+        ],
+        "patterns": []
+      },
+      "notes": "",
+      "wordType": "noun",
+      "createdAt": "2026-12-07T00:00:00.000Z"
+    },
+    {
+      "id": "word_308",
+      "lemma": "Geige",
+      "article": "die",
+      "translations": [
+        {
+          "text": "violín",
+          "language": "es"
+        },
+        {
+          "text": "violin",
+          "language": "en"
+        }
+      ],
+      "domains": [
+        "culture"
+      ],
+      "sets": [
+        "a1_core"
+      ],
+      "level": "A1",
+      "plural": {
+        "form": "Geigen",
+        "suffix": "n",
+        "umlaut": false,
+        "vowelChanges": []
+      },
+      "pronunciation": {
+        "syllables": [
+          "Gei",
+          "ge"
+        ],
+        "stress": {
+          "primary": 1,
+          "secondary": []
+        },
+        "vowels": [
+          {
+            "grapheme": "ei",
+            "start": 2,
+            "end": 3,
+            "syllable": 1,
+            "quantity": "long"
+          },
+          {
+            "grapheme": "e",
+            "start": 5,
+            "end": 5,
+            "syllable": 2,
+            "quantity": "short"
+          }
+        ],
+        "patterns": [
+          {
+            "patternId": "ei",
+            "start": 2,
+            "end": 3,
+            "syllable": 1
+          }
+        ]
+      },
+      "notes": "",
+      "wordType": "noun",
+      "createdAt": "2026-12-07T00:00:00.000Z"
+    },
+    {
+      "id": "word_309",
+      "lemma": "Kind",
+      "article": "das",
+      "translations": [
+        {
+          "text": "niño; niña",
+          "language": "es"
+        },
+        {
+          "text": "child",
+          "language": "en"
+        }
+      ],
+      "domains": [
+        "people"
+      ],
+      "sets": [
+        "a1_core"
+      ],
+      "level": "A1",
+      "plural": {
+        "form": "Kinder",
+        "suffix": "er",
+        "umlaut": false,
+        "vowelChanges": []
+      },
+      "pronunciation": {
+        "syllables": [
+          "Kind"
+        ],
+        "stress": {
+          "primary": 1,
+          "secondary": []
+        },
+        "vowels": [
+          {
+            "grapheme": "i",
+            "start": 2,
+            "end": 2,
+            "syllable": 1,
+            "quantity": "short"
+          }
+        ],
+        "patterns": []
+      },
+      "notes": "",
+      "wordType": "noun",
+      "createdAt": "2026-12-07T00:00:00.000Z"
+    },
+    {
+      "id": "word_310",
+      "lemma": "Tochter",
+      "article": "die",
+      "translations": [
+        {
+          "text": "hija",
+          "language": "es"
+        },
+        {
+          "text": "daughter",
+          "language": "en"
+        }
+      ],
+      "domains": [
+        "people"
+      ],
+      "sets": [
+        "a1_core"
+      ],
+      "level": "A1",
+      "plural": {
+        "form": "Töchter",
+        "suffix": "er",
+        "umlaut": true,
+        "vowelChanges": [
+          {
+            "from": "o",
+            "to": "ö"
+          }
+        ]
+      },
+      "pronunciation": {
+        "syllables": [
+          "Toch",
+          "ter"
+        ],
+        "stress": {
+          "primary": 1,
+          "secondary": []
+        },
+        "vowels": [
+          {
+            "grapheme": "o",
+            "start": 2,
+            "end": 2,
+            "syllable": 1,
+            "quantity": "short"
+          },
+          {
+            "grapheme": "e",
+            "start": 6,
+            "end": 6,
+            "syllable": 2,
+            "quantity": "short"
+          }
+        ],
+        "patterns": [
+          {
+            "patternId": "ch-hard",
+            "start": 3,
+            "end": 4,
+            "syllable": 1
+          }
+        ]
+      },
+      "notes": "",
+      "wordType": "noun",
+      "createdAt": "2026-12-07T00:00:00.000Z"
+    },
+    {
+      "id": "word_311",
+      "lemma": "Familie",
+      "article": "die",
+      "translations": [
+        {
+          "text": "familia",
+          "language": "es"
+        },
+        {
+          "text": "family",
+          "language": "en"
+        }
+      ],
+      "domains": [
+        "people"
+      ],
+      "sets": [
+        "a1_core"
+      ],
+      "level": "A1",
+      "plural": {
+        "form": "Familien",
+        "suffix": "n",
+        "umlaut": false,
+        "vowelChanges": []
+      },
+      "pronunciation": {
+        "syllables": [
+          "Fa",
+          "mi",
+          "lie"
+        ],
+        "stress": {
+          "primary": 2,
+          "secondary": []
+        },
+        "vowels": [
+          {
+            "grapheme": "a",
+            "start": 2,
+            "end": 2,
+            "syllable": 1,
+            "quantity": "short"
+          },
+          {
+            "grapheme": "i",
+            "start": 4,
+            "end": 4,
+            "syllable": 2,
+            "quantity": "long"
+          },
+          {
+            "grapheme": "ie",
+            "start": 6,
+            "end": 7,
+            "syllable": 3,
+            "quantity": "long"
+          }
+        ],
+        "patterns": [
+          {
+            "patternId": "ie",
+            "start": 6,
+            "end": 7,
+            "syllable": 3
+          }
+        ]
+      },
+      "notes": "",
+      "wordType": "noun",
+      "createdAt": "2026-12-07T00:00:00.000Z"
+    },
+    {
+      "id": "word_312",
+      "lemma": "Bibliothek",
+      "article": "die",
+      "translations": [
+        {
+          "text": "biblioteca",
+          "language": "es"
+        },
+        {
+          "text": "library",
+          "language": "en"
+        }
+      ],
+      "domains": [
+        "places"
+      ],
+      "sets": [
+        "a1_core"
+      ],
+      "level": "A1",
+      "plural": {
+        "form": "Bibliotheken",
+        "suffix": "en",
+        "umlaut": false,
+        "vowelChanges": []
+      },
+      "pronunciation": {
+        "syllables": [
+          "Bi",
+          "bli",
+          "o",
+          "thek"
+        ],
+        "stress": {
+          "primary": 4,
+          "secondary": []
+        },
+        "vowels": [
+          {
+            "grapheme": "i",
+            "start": 2,
+            "end": 2,
+            "syllable": 1,
+            "quantity": "short"
+          },
+          {
+            "grapheme": "i",
+            "start": 5,
+            "end": 5,
+            "syllable": 2,
+            "quantity": "short"
+          },
+          {
+            "grapheme": "o",
+            "start": 6,
+            "end": 6,
+            "syllable": 3,
+            "quantity": "short"
+          },
+          {
+            "grapheme": "e",
+            "start": 9,
+            "end": 9,
+            "syllable": 4,
+            "quantity": "long"
+          }
+        ],
+        "patterns": []
+      },
+      "notes": "",
+      "wordType": "noun",
+      "createdAt": "2026-12-07T00:00:00.000Z"
+    },
+    {
+      "id": "word_313",
+      "lemma": "Uhr",
+      "article": "die",
+      "translations": [
+        {
+          "text": "reloj; hora del reloj",
+          "language": "es"
+        },
+        {
+          "text": "clock; o'clock",
+          "language": "en"
+        }
+      ],
+      "domains": [
+        "time"
+      ],
+      "sets": [
+        "a1_core"
+      ],
+      "level": "A1",
+      "plural": {
+        "form": "Uhren",
+        "suffix": "en",
+        "umlaut": false,
+        "vowelChanges": []
+      },
+      "pronunciation": {
+        "syllables": [
+          "Uhr"
+        ],
+        "stress": {
+          "primary": 1,
+          "secondary": []
+        },
+        "vowels": [
+          {
+            "grapheme": "U",
+            "start": 1,
+            "end": 1,
+            "syllable": 1,
+            "quantity": "long"
+          }
+        ],
+        "patterns": [
+          {
+            "patternId": "h-long",
+            "start": 2,
+            "end": 2,
+            "syllable": 1
+          }
+        ]
+      },
+      "notes": "",
+      "wordType": "noun",
+      "createdAt": "2026-12-07T00:00:00.000Z"
+    },
+    {
+      "id": "word_314",
+      "lemma": "Stunde",
+      "article": "die",
+      "translations": [
+        {
+          "text": "hora de duración",
+          "language": "es"
+        },
+        {
+          "text": "hour",
+          "language": "en"
+        }
+      ],
+      "domains": [
+        "time"
+      ],
+      "sets": [
+        "a1_core"
+      ],
+      "level": "A1",
+      "plural": {
+        "form": "Stunden",
+        "suffix": "n",
+        "umlaut": false,
+        "vowelChanges": []
+      },
+      "pronunciation": {
+        "syllables": [
+          "Stun",
+          "de"
+        ],
+        "stress": {
+          "primary": 1,
+          "secondary": []
+        },
+        "vowels": [
+          {
+            "grapheme": "u",
+            "start": 3,
+            "end": 3,
+            "syllable": 1,
+            "quantity": "short"
+          },
+          {
+            "grapheme": "e",
+            "start": 6,
+            "end": 6,
+            "syllable": 2,
+            "quantity": "short"
+          }
+        ],
+        "patterns": [
+          {
+            "patternId": "st",
+            "start": 1,
+            "end": 2,
+            "syllable": 1
+          }
+        ]
+      },
+      "notes": "",
+      "wordType": "noun",
+      "createdAt": "2026-12-07T00:00:00.000Z"
+    },
+    {
+      "id": "word_315",
+      "lemma": "Uhrzeit",
+      "article": "die",
+      "translations": [
+        {
+          "text": "hora indicada por el reloj",
+          "language": "es"
+        },
+        {
+          "text": "clock time",
+          "language": "en"
+        }
+      ],
+      "domains": [
+        "time"
+      ],
+      "sets": [
+        "a1_core"
+      ],
+      "level": "A1",
+      "plural": {
+        "form": "Uhrzeiten",
+        "suffix": "en",
+        "umlaut": false,
+        "vowelChanges": []
+      },
+      "pronunciation": {
+        "syllables": [
+          "Uhr",
+          "zeit"
+        ],
+        "stress": {
+          "primary": 1,
+          "secondary": [
+            2
+          ]
+        },
+        "vowels": [
+          {
+            "grapheme": "U",
+            "start": 1,
+            "end": 1,
+            "syllable": 1,
+            "quantity": "long"
+          },
+          {
+            "grapheme": "ei",
+            "start": 5,
+            "end": 6,
+            "syllable": 2,
+            "quantity": "long"
+          }
+        ],
+        "patterns": [
+          {
+            "patternId": "h-long",
+            "start": 2,
+            "end": 2,
+            "syllable": 1
+          },
+          {
+            "patternId": "ei",
+            "start": 5,
+            "end": 6,
+            "syllable": 2
+          }
+        ]
+      },
+      "notes": "",
+      "wordType": "noun",
+      "createdAt": "2026-12-07T00:00:00.000Z"
+    },
+    {
+      "id": "word_316",
+      "lemma": "Vater",
+      "article": "der",
+      "translations": [
+        {
+          "text": "padre",
+          "language": "es"
+        },
+        {
+          "text": "father",
+          "language": "en"
+        }
+      ],
+      "domains": [
+        "people"
+      ],
+      "sets": [
+        "a1_core"
+      ],
+      "level": "A1",
+      "plural": {
+        "form": "Väter",
+        "suffix": "er",
+        "umlaut": true,
+        "vowelChanges": [
+          {
+            "from": "a",
+            "to": "ä"
+          }
+        ]
+      },
+      "pronunciation": {
+        "syllables": [
+          "Va",
+          "ter"
+        ],
+        "stress": {
+          "primary": 1,
+          "secondary": []
+        },
+        "vowels": [
+          {
+            "grapheme": "a",
+            "start": 2,
+            "end": 2,
+            "syllable": 1,
+            "quantity": "long"
+          },
+          {
+            "grapheme": "e",
+            "start": 4,
+            "end": 4,
+            "syllable": 2,
+            "quantity": "short"
+          }
+        ],
+        "patterns": [
+          {
+            "patternId": "v",
+            "start": 1,
+            "end": 1,
+            "syllable": 1
+          }
+        ]
+      },
+      "notes": "",
+      "wordType": "noun",
+      "createdAt": "2026-12-07T00:00:00.000Z"
+    },
+    {
+      "id": "word_317",
+      "lemma": "Mutter",
+      "article": "die",
+      "translations": [
+        {
+          "text": "madre",
+          "language": "es"
+        },
+        {
+          "text": "mother",
+          "language": "en"
+        }
+      ],
+      "domains": [
+        "people"
+      ],
+      "sets": [
+        "a1_core"
+      ],
+      "level": "A1",
+      "plural": {
+        "form": "Mütter",
+        "suffix": "er",
+        "umlaut": true,
+        "vowelChanges": [
+          {
+            "from": "u",
+            "to": "ü"
+          }
+        ]
+      },
+      "pronunciation": {
+        "syllables": [
+          "Mut",
+          "ter"
+        ],
+        "stress": {
+          "primary": 1,
+          "secondary": []
+        },
+        "vowels": [
+          {
+            "grapheme": "u",
+            "start": 2,
+            "end": 2,
+            "syllable": 1,
+            "quantity": "short"
+          },
+          {
+            "grapheme": "e",
+            "start": 5,
+            "end": 5,
+            "syllable": 2,
+            "quantity": "short"
+          }
+        ],
+        "patterns": []
+      },
+      "notes": "",
+      "wordType": "noun",
+      "createdAt": "2026-12-07T00:00:00.000Z"
+    },
+    {
+      "id": "word_318",
+      "lemma": "Eltern",
+      "article": "die",
+      "translations": [
+        {
+          "text": "padres",
+          "language": "es"
+        },
+        {
+          "text": "parents",
+          "language": "en"
+        }
+      ],
+      "domains": [
+        "people"
+      ],
+      "sets": [
+        "a1_core"
+      ],
+      "level": "A1",
+      "plural": {
+        "form": "Eltern",
+        "suffix": "",
+        "umlaut": false,
+        "vowelChanges": []
+      },
+      "pronunciation": {
+        "syllables": [
+          "El",
+          "tern"
+        ],
+        "stress": {
+          "primary": 1,
+          "secondary": []
+        },
+        "vowels": [
+          {
+            "grapheme": "E",
+            "start": 1,
+            "end": 1,
+            "syllable": 1,
+            "quantity": "short"
+          },
+          {
+            "grapheme": "e",
+            "start": 4,
+            "end": 4,
+            "syllable": 2,
+            "quantity": "short"
+          }
+        ],
+        "patterns": []
+      },
+      "notes": "",
+      "wordType": "noun",
+      "createdAt": "2026-12-07T00:00:00.000Z"
+    },
+    {
+      "id": "word_319",
+      "lemma": "Bruder",
+      "article": "der",
+      "translations": [
+        {
+          "text": "hermano",
+          "language": "es"
+        },
+        {
+          "text": "brother",
+          "language": "en"
+        }
+      ],
+      "domains": [
+        "people"
+      ],
+      "sets": [
+        "a1_core"
+      ],
+      "level": "A1",
+      "plural": {
+        "form": "Brüder",
+        "suffix": "er",
+        "umlaut": true,
+        "vowelChanges": [
+          {
+            "from": "u",
+            "to": "ü"
+          }
+        ]
+      },
+      "pronunciation": {
+        "syllables": [
+          "Bru",
+          "der"
+        ],
+        "stress": {
+          "primary": 1,
+          "secondary": []
+        },
+        "vowels": [
+          {
+            "grapheme": "u",
+            "start": 3,
+            "end": 3,
+            "syllable": 1,
+            "quantity": "long"
+          },
+          {
+            "grapheme": "e",
+            "start": 5,
+            "end": 5,
+            "syllable": 2,
+            "quantity": "short"
+          }
+        ],
+        "patterns": []
+      },
+      "notes": "",
+      "wordType": "noun",
+      "createdAt": "2026-12-07T00:00:00.000Z"
+    },
+    {
+      "id": "word_320",
+      "lemma": "Schwester",
+      "article": "die",
+      "translations": [
+        {
+          "text": "hermana",
+          "language": "es"
+        },
+        {
+          "text": "sister",
+          "language": "en"
+        }
+      ],
+      "domains": [
+        "people"
+      ],
+      "sets": [
+        "a1_core"
+      ],
+      "level": "A1",
+      "plural": {
+        "form": "Schwestern",
+        "suffix": "n",
+        "umlaut": false,
+        "vowelChanges": []
+      },
+      "pronunciation": {
+        "syllables": [
+          "Schwes",
+          "ter"
+        ],
+        "stress": {
+          "primary": 1,
+          "secondary": []
+        },
+        "vowels": [
+          {
+            "grapheme": "e",
+            "start": 5,
+            "end": 5,
+            "syllable": 1,
+            "quantity": "short"
+          },
+          {
+            "grapheme": "e",
+            "start": 8,
+            "end": 8,
+            "syllable": 2,
+            "quantity": "short"
+          }
+        ],
+        "patterns": [
+          {
+            "patternId": "sch",
+            "start": 1,
+            "end": 3,
+            "syllable": 1
+          }
+        ]
+      },
+      "notes": "",
+      "wordType": "noun",
+      "createdAt": "2026-12-07T00:00:00.000Z"
+    },
+    {
+      "id": "word_321",
+      "lemma": "Sohn",
+      "article": "der",
+      "translations": [
+        {
+          "text": "hijo",
+          "language": "es"
+        },
+        {
+          "text": "son",
+          "language": "en"
+        }
+      ],
+      "domains": [
+        "people"
+      ],
+      "sets": [
+        "a1_core"
+      ],
+      "level": "A1",
+      "plural": {
+        "form": "Söhne",
+        "suffix": "e",
+        "umlaut": true,
+        "vowelChanges": [
+          {
+            "from": "o",
+            "to": "ö"
+          }
+        ]
+      },
+      "pronunciation": {
+        "syllables": [
+          "Sohn"
+        ],
+        "stress": {
+          "primary": 1,
+          "secondary": []
+        },
+        "vowels": [
+          {
+            "grapheme": "o",
+            "start": 2,
+            "end": 2,
+            "syllable": 1,
+            "quantity": "long"
+          }
+        ],
+        "patterns": [
+          {
+            "patternId": "h-long",
+            "start": 3,
+            "end": 3,
+            "syllable": 1
+          }
+        ]
+      },
+      "notes": "",
+      "wordType": "noun",
+      "createdAt": "2026-12-07T00:00:00.000Z"
+    },
+    {
+      "id": "word_322",
+      "lemma": "schlafen",
+      "article": null,
+      "translations": [
+        {
+          "text": "dormir",
+          "language": "es"
+        },
+        {
+          "text": "to sleep",
+          "language": "en"
+        }
+      ],
+      "domains": [
+        "home"
+      ],
+      "sets": [
+        "a1_core"
+      ],
+      "level": "A1",
+      "plural": {
+        "form": "",
+        "suffix": "",
+        "umlaut": false,
+        "vowelChanges": []
+      },
+      "pronunciation": {
+        "syllables": [
+          "schla",
+          "fen"
+        ],
+        "stress": {
+          "primary": 1,
+          "secondary": []
+        },
+        "vowels": [
+          {
+            "grapheme": "a",
+            "start": 5,
+            "end": 5,
+            "syllable": 1,
+            "quantity": "long"
+          },
+          {
+            "grapheme": "e",
+            "start": 7,
+            "end": 7,
+            "syllable": 2,
+            "quantity": "short"
+          }
+        ],
+        "patterns": [
+          {
+            "patternId": "sch",
+            "start": 1,
+            "end": 3,
+            "syllable": 1
+          }
+        ]
+      },
+      "notes": "",
+      "wordType": "verb",
+      "createdAt": "2026-12-07T00:00:00.000Z"
+    },
+    {
+      "id": "word_323",
+      "lemma": "treffen",
+      "article": null,
+      "translations": [
+        {
+          "text": "quedar con; encontrarse con",
+          "language": "es"
+        },
+        {
+          "text": "to meet",
+          "language": "en"
+        }
+      ],
+      "domains": [
+        "people"
+      ],
+      "sets": [
+        "a1_core"
+      ],
+      "level": "A1",
+      "plural": {
+        "form": "",
+        "suffix": "",
+        "umlaut": false,
+        "vowelChanges": []
+      },
+      "pronunciation": {
+        "syllables": [
+          "tref",
+          "fen"
+        ],
+        "stress": {
+          "primary": 1,
+          "secondary": []
+        },
+        "vowels": [
+          {
+            "grapheme": "e",
+            "start": 3,
+            "end": 3,
+            "syllable": 1,
+            "quantity": "short"
+          },
+          {
+            "grapheme": "e",
+            "start": 6,
+            "end": 6,
+            "syllable": 2,
+            "quantity": "short"
+          }
+        ],
+        "patterns": []
+      },
+      "notes": "",
+      "wordType": "verb",
+      "createdAt": "2026-12-07T00:00:00.000Z"
+    },
+    {
+      "id": "word_324",
+      "lemma": "duschen",
+      "article": null,
+      "translations": [
+        {
+          "text": "ducharse",
+          "language": "es"
+        },
+        {
+          "text": "to shower",
+          "language": "en"
+        }
+      ],
+      "domains": [
+        "home"
+      ],
+      "sets": [
+        "a1_core"
+      ],
+      "level": "A1",
+      "plural": {
+        "form": "",
+        "suffix": "",
+        "umlaut": false,
+        "vowelChanges": []
+      },
+      "pronunciation": {
+        "syllables": [
+          "du",
+          "schen"
+        ],
+        "stress": {
+          "primary": 1,
+          "secondary": []
+        },
+        "vowels": [
+          {
+            "grapheme": "u",
+            "start": 2,
+            "end": 2,
+            "syllable": 1,
+            "quantity": "short"
+          },
+          {
+            "grapheme": "e",
+            "start": 6,
+            "end": 6,
+            "syllable": 2,
+            "quantity": "short"
+          }
+        ],
+        "patterns": [
+          {
+            "patternId": "sch",
+            "start": 3,
+            "end": 5,
+            "syllable": 1
+          }
+        ]
+      },
+      "notes": "",
+      "wordType": "verb",
+      "createdAt": "2026-12-07T00:00:00.000Z"
+    },
+    {
+      "id": "word_325",
+      "lemma": "sehen",
+      "article": null,
+      "translations": [
+        {
+          "text": "ver; mirar",
+          "language": "es"
+        },
+        {
+          "text": "to see",
+          "language": "en"
+        }
+      ],
+      "domains": [
+        "communication"
+      ],
+      "sets": [
+        "a1_core"
+      ],
+      "level": "A1",
+      "plural": {
+        "form": "",
+        "suffix": "",
+        "umlaut": false,
+        "vowelChanges": []
+      },
+      "pronunciation": {
+        "syllables": [
+          "se",
+          "hen"
+        ],
+        "stress": {
+          "primary": 1,
+          "secondary": []
+        },
+        "vowels": [
+          {
+            "grapheme": "e",
+            "start": 2,
+            "end": 2,
+            "syllable": 1,
+            "quantity": "long"
+          },
+          {
+            "grapheme": "e",
+            "start": 4,
+            "end": 4,
+            "syllable": 2,
+            "quantity": "short"
+          }
+        ],
+        "patterns": [
+          {
+            "patternId": "h-long",
+            "start": 3,
+            "end": 3,
+            "syllable": 1
+          }
+        ]
+      },
+      "notes": "",
+      "wordType": "verb",
+      "createdAt": "2026-12-07T00:00:00.000Z"
+    },
+    {
+      "id": "word_326",
+      "lemma": "bleiben",
+      "article": null,
+      "translations": [
+        {
+          "text": "quedarse; permanecer",
+          "language": "es"
+        },
+        {
+          "text": "to stay; to remain",
+          "language": "en"
+        }
+      ],
+      "domains": [
+        "home"
+      ],
+      "sets": [
+        "a1_core"
+      ],
+      "level": "A1",
+      "plural": {
+        "form": "",
+        "suffix": "",
+        "umlaut": false,
+        "vowelChanges": []
+      },
+      "pronunciation": {
+        "syllables": [
+          "blei",
+          "ben"
+        ],
+        "stress": {
+          "primary": 1,
+          "secondary": []
+        },
+        "vowels": [
+          {
+            "grapheme": "ei",
+            "start": 3,
+            "end": 4,
+            "syllable": 1,
+            "quantity": "long"
+          },
+          {
+            "grapheme": "e",
+            "start": 6,
+            "end": 6,
+            "syllable": 2,
+            "quantity": "short"
+          }
+        ],
+        "patterns": [
+          {
+            "patternId": "ei",
+            "start": 3,
+            "end": 4,
+            "syllable": 1
+          }
+        ]
+      },
+      "notes": "",
+      "wordType": "verb",
+      "createdAt": "2026-12-07T00:00:00.000Z"
+    },
+    {
+      "id": "word_327",
+      "lemma": "beschreiben",
+      "article": null,
+      "translations": [
+        {
+          "text": "describir",
+          "language": "es"
+        },
+        {
+          "text": "to describe",
+          "language": "en"
+        }
+      ],
+      "domains": [
+        "communication"
+      ],
+      "sets": [
+        "a1_core"
+      ],
+      "level": "A1",
+      "plural": {
+        "form": "",
+        "suffix": "",
+        "umlaut": false,
+        "vowelChanges": []
+      },
+      "pronunciation": {
+        "syllables": [
+          "be",
+          "schrei",
+          "ben"
+        ],
+        "stress": {
+          "primary": 2,
+          "secondary": []
+        },
+        "vowels": [
+          {
+            "grapheme": "e",
+            "start": 2,
+            "end": 2,
+            "syllable": 1,
+            "quantity": "short"
+          },
+          {
+            "grapheme": "ei",
+            "start": 7,
+            "end": 8,
+            "syllable": 2,
+            "quantity": "long"
+          },
+          {
+            "grapheme": "e",
+            "start": 10,
+            "end": 10,
+            "syllable": 3,
+            "quantity": "short"
+          }
+        ],
+        "patterns": [
+          {
+            "patternId": "sch",
+            "start": 3,
+            "end": 5,
+            "syllable": 1
+          },
+          {
+            "patternId": "ei",
+            "start": 7,
+            "end": 8,
+            "syllable": 2
+          }
+        ]
+      },
+      "notes": "",
+      "wordType": "verb",
+      "createdAt": "2026-12-07T00:00:00.000Z"
+    },
+    {
+      "id": "word_328",
+      "lemma": "besuchen",
+      "article": null,
+      "translations": [
+        {
+          "text": "visitar",
+          "language": "es"
+        },
+        {
+          "text": "to visit",
+          "language": "en"
+        }
+      ],
+      "domains": [
+        "people"
+      ],
+      "sets": [
+        "a1_core"
+      ],
+      "level": "A1",
+      "plural": {
+        "form": "",
+        "suffix": "",
+        "umlaut": false,
+        "vowelChanges": []
+      },
+      "pronunciation": {
+        "syllables": [
+          "be",
+          "su",
+          "chen"
+        ],
+        "stress": {
+          "primary": 2,
+          "secondary": []
+        },
+        "vowels": [
+          {
+            "grapheme": "e",
+            "start": 2,
+            "end": 2,
+            "syllable": 1,
+            "quantity": "short"
+          },
+          {
+            "grapheme": "u",
+            "start": 4,
+            "end": 4,
+            "syllable": 2,
+            "quantity": "long"
+          },
+          {
+            "grapheme": "e",
+            "start": 7,
+            "end": 7,
+            "syllable": 3,
+            "quantity": "short"
+          }
+        ],
+        "patterns": [
+          {
+            "patternId": "ch-hard",
+            "start": 5,
+            "end": 6,
+            "syllable": 3
+          }
+        ]
+      },
+      "notes": "",
+      "wordType": "verb",
+      "createdAt": "2026-12-07T00:00:00.000Z"
+    },
+    {
+      "id": "word_329",
+      "lemma": "können",
+      "article": null,
+      "translations": [
+        {
+          "text": "poder; saber hacer",
+          "language": "es"
+        },
+        {
+          "text": "can; to be able to",
+          "language": "en"
+        }
+      ],
+      "domains": [
+        "communication"
+      ],
+      "sets": [
+        "a1_core"
+      ],
+      "level": "A1",
+      "plural": {
+        "form": "",
+        "suffix": "",
+        "umlaut": false,
+        "vowelChanges": []
+      },
+      "pronunciation": {
+        "syllables": [
+          "kön",
+          "nen"
+        ],
+        "stress": {
+          "primary": 1,
+          "secondary": []
+        },
+        "vowels": [
+          {
+            "grapheme": "ö",
+            "start": 2,
+            "end": 2,
+            "syllable": 1,
+            "quantity": "short"
+          },
+          {
+            "grapheme": "e",
+            "start": 5,
+            "end": 5,
+            "syllable": 2,
+            "quantity": "short"
+          }
+        ],
+        "patterns": []
+      },
+      "notes": "Verbo modal: el infinitivo va al final de la oración principal.",
+      "wordType": "verb",
+      "createdAt": "2026-12-07T00:00:00.000Z"
+    },
+    {
+      "id": "word_330",
+      "lemma": "anrufen",
+      "article": null,
+      "translations": [
+        {
+          "text": "llamar por teléfono a alguien",
+          "language": "es"
+        },
+        {
+          "text": "to call someone",
+          "language": "en"
+        }
+      ],
+      "domains": [
+        "communication"
+      ],
+      "sets": [
+        "a1_core"
+      ],
+      "level": "A1",
+      "plural": {
+        "form": "",
+        "suffix": "",
+        "umlaut": false,
+        "vowelChanges": []
+      },
+      "pronunciation": {
+        "syllables": [
+          "an",
+          "ru",
+          "fen"
+        ],
+        "stress": {
+          "primary": 1,
+          "secondary": [
+            2
+          ]
+        },
+        "vowels": [
+          {
+            "grapheme": "a",
+            "start": 1,
+            "end": 1,
+            "syllable": 1,
+            "quantity": "short"
+          },
+          {
+            "grapheme": "u",
+            "start": 4,
+            "end": 4,
+            "syllable": 2,
+            "quantity": "long"
+          },
+          {
+            "grapheme": "e",
+            "start": 6,
+            "end": 6,
+            "syllable": 3,
+            "quantity": "short"
+          }
+        ],
+        "patterns": []
+      },
+      "notes": "Verbo separable: Ich rufe dich an.",
+      "wordType": "verb",
+      "createdAt": "2026-12-07T00:00:00.000Z"
+    },
+    {
+      "id": "word_331",
+      "lemma": "telefonieren",
+      "article": null,
+      "translations": [
+        {
+          "text": "hablar por teléfono",
+          "language": "es"
+        },
+        {
+          "text": "to talk on the phone",
+          "language": "en"
+        }
+      ],
+      "domains": [
+        "communication"
+      ],
+      "sets": [
+        "a1_core"
+      ],
+      "level": "A1",
+      "plural": {
+        "form": "",
+        "suffix": "",
+        "umlaut": false,
+        "vowelChanges": []
+      },
+      "pronunciation": {
+        "syllables": [
+          "te",
+          "le",
+          "fo",
+          "nie",
+          "ren"
+        ],
+        "stress": {
+          "primary": 4,
+          "secondary": []
+        },
+        "vowels": [
+          {
+            "grapheme": "e",
+            "start": 2,
+            "end": 2,
+            "syllable": 1,
+            "quantity": "short"
+          },
+          {
+            "grapheme": "e",
+            "start": 4,
+            "end": 4,
+            "syllable": 2,
+            "quantity": "short"
+          },
+          {
+            "grapheme": "o",
+            "start": 6,
+            "end": 6,
+            "syllable": 3,
+            "quantity": "short"
+          },
+          {
+            "grapheme": "ie",
+            "start": 8,
+            "end": 9,
+            "syllable": 4,
+            "quantity": "long"
+          },
+          {
+            "grapheme": "e",
+            "start": 11,
+            "end": 11,
+            "syllable": 5,
+            "quantity": "short"
+          }
+        ],
+        "patterns": [
+          {
+            "patternId": "ie",
+            "start": 8,
+            "end": 9,
+            "syllable": 4
+          }
+        ]
+      },
+      "notes": "Suele construirse con mit + Dativ: mit jemandem telefonieren.",
+      "wordType": "verb",
+      "createdAt": "2026-12-07T00:00:00.000Z"
+    },
+    {
+      "id": "base_word_bahn",
+      "lemma": "Bahn",
+      "article": "die",
+      "translations": [
+        {
+          "text": "ferrocarril",
+          "language": "es"
+        },
+        {
+          "text": "railway",
+          "language": "en"
+        }
+      ],
+      "domains": [
+        "transport"
+      ],
+      "sets": [
+        "a1_core"
+      ],
+      "level": "A1",
+      "plural": {
+        "form": "Bahne",
+        "suffix": "e",
+        "umlaut": false,
+        "vowelChanges": []
+      },
+      "pronunciation": {
+        "syllables": [
+          "Bahn"
+        ],
+        "stress": {
+          "primary": 1,
+          "secondary": []
+        },
+        "vowels": [
+          {
+            "grapheme": "a",
+            "start": 2,
+            "end": 2,
+            "syllable": 1,
+            "quantity": "long"
+          }
+        ],
+        "patterns": []
+      },
+      "notes": "",
+      "wordType": "noun",
+      "createdAt": "2026-05-14T00:00:00.000Z",
+      "isBase": true,
+      "isRelated": false,
+      "articles": [
+        "die"
+      ]
+    },
+    {
+      "id": "base_word_karte",
+      "lemma": "Karte",
+      "article": "die",
+      "translations": [
+        {
+          "text": "tarjeta",
+          "language": "es"
+        },
+        {
+          "text": "card",
+          "language": "en"
+        }
+      ],
+      "domains": [
+        "objects"
+      ],
+      "sets": [
+        "a1_core"
+      ],
+      "level": "A1",
+      "plural": {
+        "form": "Kartee",
+        "suffix": "e",
+        "umlaut": false,
+        "vowelChanges": []
+      },
+      "pronunciation": {
+        "syllables": [
+          "Kar",
+          "te"
+        ],
+        "stress": {
+          "primary": 1,
+          "secondary": []
+        },
+        "vowels": [
+          {
+            "grapheme": "a",
+            "start": 2,
+            "end": 2,
+            "syllable": 1,
+            "quantity": "long"
+          },
+          {
+            "grapheme": "e",
+            "start": 5,
+            "end": 5,
+            "syllable": 2,
+            "quantity": "short"
+          }
+        ],
+        "patterns": []
+      },
+      "notes": "",
+      "wordType": "noun",
+      "createdAt": "2026-05-18T00:00:00.000Z",
+      "isBase": true,
+      "isRelated": false,
+      "articles": [
+        "die"
+      ]
+    },
+    {
+      "id": "base_word_see",
+      "lemma": "See",
+      "article": "der",
+      "translations": [
+        {
+          "text": "el lago",
+          "language": "es"
+        },
+        {
+          "text": "lake",
+          "language": "en"
+        }
+      ],
+      "domains": [
+        "landscape"
+      ],
+      "sets": [
+        "a1_core"
+      ],
+      "level": "A1",
+      "plural": {
+        "form": "Seen",
+        "suffix": "",
+        "umlaut": false,
+        "vowelChanges": []
+      },
+      "pronunciation": {
+        "syllables": [
+          "See"
+        ],
+        "stress": {
+          "primary": 1,
+          "secondary": []
+        },
+        "vowels": [
+          {
+            "grapheme": "ee",
+            "start": 2,
+            "end": 3,
+            "syllable": 1,
+            "quantity": "long"
+          }
+        ],
+        "patterns": []
+      },
+      "notes": "",
+      "wordType": "noun",
+      "createdAt": "2026-03-14T00:00:00.000Z",
+      "isBase": true,
+      "isRelated": false,
+      "articles": [
+        "der",
+        "die"
+      ]
     }
   ],
   "domains": [
@@ -21949,6 +23915,12 @@
       "order": 4
     },
     {
+      "id": "grammar_cases",
+      "categoryId": "grammar",
+      "name": "Kasus y Ergänzungen",
+      "order": 5
+    },
+    {
       "id": "verbs_basics",
       "categoryId": "verbs",
       "name": "Verbos básicos",
@@ -22025,6 +23997,12 @@
       "categoryId": "vocabulary",
       "name": "Naturaleza y paisaje",
       "order": 6
+    },
+    {
+      "id": "vocab_routines",
+      "categoryId": "vocabulary",
+      "name": "Rutinas, compras y conversación",
+      "order": 7
     },
     {
       "id": "numbers_main",
@@ -22486,9 +24464,9 @@
       "id": "lesson_041",
       "categoryId": "grammar",
       "subcategoryId": "grammar_local_prepositions",
-      "title": "Nach, in, im e ins: destino y ubicación",
-      "summary": "Distinguir desplazamiento, ubicación y nombres geográficos.",
-      "content": "La elección depende de la pregunta y del tipo de lugar. No traduzcas cada preposición española de forma aislada.\n\n**1. nach**: se usa normalmente con ciudades y países sin artículo cuando expresamos destino: **Ich fahre nach Berlin.**, **Wir fliegen nach Deutschland.** También se dice **nach Hause** (a casa). No se usa normalmente con países que llevan artículo: se dice **in die Schweiz**, **in die Türkei**.\n\n**2. in + Akkusativ**: destino hacia el interior de un lugar; responde a **Wohin?** (¿adónde?): **Ich gehe in den Supermarkt.**, **Ich gehe in die Bäckerei.**, **Ich gehe ins Kino.**\n\n**3. in + Dativ**: ubicación; responde a **Wo?** (¿dónde?): **Ich bin im Supermarkt.**, **Ich bin in der Bäckerei.**, **Ich bin im Kino.**\n\n**4. im e ins son contracciones:** **im = in dem** (dativo); **ins = in das** (acusativo). Ejemplos: **im Park** (en el parque), **ins Kino** (al cine). Con femenino no hay contracción: **in der Schule** (en la escuela), **in die Schule** (a la escuela).\n\n**Comparación clave:** Ich bin im Supermarkt (estoy dentro/en el supermercado: Wo? + dativo). Ich gehe in den Supermarkt (voy al supermercado: Wohin? + acusativo).\n\nOtras referencias temporales: **im Januar** (en enero), **am Montag** (el lunes), **um acht Uhr** (a las ocho).",
+      "title": "Nach, in, im e ins: ubicación y destino",
+      "summary": "Reconocer la construcción en ejemplos alemanes sin traducir caso por caso.",
+      "content": "## Nach, in, im e ins\n\nAprende la preposición y el patrón completo. Compara los ejemplos en alemán:\n\n- **nach + nombre de ciudad o país sin artículo:** **Ich fahre nach Berlin.** / **Ich fliege nach Spanien.**\n- **in + Dativ** para una ubicación: **Ich bin in Berlin.** / **Ich bin in der Küche.**\n- **in + Akkusativ** para un destino: **Ich gehe in die Küche.**\n- **im = in dem:** **Ich bin im Kino.**\n- **ins = in das:** **Ich gehe ins Kino.**\n\nCon **in** pregunta **Wo?** para la ubicación y **Wohin?** para el destino. No decidas por el movimiento físico solamente: **Ich laufe im Park** expresa dónde; **Ich laufe in den Park** expresa adónde.",
       "level": "A1",
       "order": 41
     },
@@ -22496,9 +24474,9 @@
       "id": "lesson_042",
       "categoryId": "cases",
       "subcategoryId": "grammar_cases_verbs",
-      "title": "Casos: función, verbos y transformación de artículos y pronombres",
-      "summary": "Primero identifica la función y el caso; después transforma artículo, posesivo, demostrativo o pronombre según género, número y caso.",
-      "content": "## 1. El orden para resolver cualquier frase\n\n1. Localiza el **verbo** y aprende qué construcción exige (por ejemplo, *helfen + Dativ*, *brauchen + Akkusativ*).\n2. Busca el **sujeto**: quién realiza la acción o de quién se dice algo. Va en **Nominativ**.\n3. Identifica los complementos que exige el verbo: **Akkusativ** (Wen? Was?) o **Dativ** (Wem?). No decidas el caso por la traducción española.\n4. Cuando ya sepas el caso, transforma el determinante y, si aparece, el pronombre. La terminación depende de **caso + género + número**.\n\n## 2. Qué función tiene cada caso\n\n- **Nominativ (Wer? / Was?)**: sujeto. **Der Mann** schläft. — El hombre duerme.\n- **Akkusativ (Wen? / Was?)**: objeto directo. Ich sehe **den Mann**. — Veo al hombre.\n- **Dativ (Wem?)**: objeto indirecto o complemento que ciertos verbos/preposiciones exigen. Ich helfe **dem Mann**. — Ayudo al hombre.\n- **Genitiv (Wessen?)**: posesión/pertenencia; se reconoce sobre todo en expresiones como **das Auto des Mannes**. Se estudia después, pero aquí queda identificado.\n\n## 3. La transformación del artículo definido: der → den / dem\n\nEsta es la tabla que tienes que dominar. La forma cambia por caso y por género:\n\n| Caso | Masculino | Femenino | Neutro | Plural |\n|---|---|---|---|---|\n| Nominativ | **der** Mann | **die** Frau | **das** Kind | **die** Kinder |\n| Akkusativ | **den** Mann | **die** Frau | **das** Kind | **die** Kinder |\n| Dativ | **dem** Mann | **der** Frau | **dem** Kind | **den** Kindern |\n| Genitiv | **des** Mannes | **der** Frau | **des** Kindes | **der** Kinder |\n\nFíjate en el cambio masculino: **der → den → dem → des**. En dativo plural el artículo es **den** y normalmente el sustantivo añade **-n**: *mit den Kindern*. Si el plural ya termina en -n o -s, no se añade otra -n.\n\nContracciones frecuentes: **zu dem = zum**, **zu der = zur**, **in dem = im**, **an dem = am**, **in das = ins**. No son casos nuevos: conservan el caso de la forma completa.\n\n## 4. Artículo indefinido: ein → einen / einem\n\n| Caso | Masculino | Femenino | Neutro |\n|---|---|---|---|\n| Nominativ | **ein** Mann | **eine** Frau | **ein** Kind |\n| Akkusativ | **einen** Mann | **eine** Frau | **ein** Kind |\n| Dativ | **einem** Mann | **einer** Frau | **einem** Kind |\n| Genitiv | **eines** Mannes | **einer** Frau | **eines** Kindes |\n\nEl plural no tiene artículo indefinido *ein*. Para negar, **kein** sigue el mismo patrón: *kein Mann, keinen Mann, keinem Mann; keine Frau, keiner Frau; kein Kind, keinem Kind; keine Kinder, keinen Kindern*.\n\n## 5. Posesivos: mein, dein, sein, ihr, unser, euer, Ihr\n\nLos posesivos se declinan como **ein**. La raíz expresa quién posee; la terminación concuerda con el sustantivo poseído y el caso.\n\n| Caso | Masculino | Femenino | Neutro | Plural |\n|---|---|---|---|---|\n| Nominativ | **mein** Vater | **meine** Mutter | **mein** Kind | **meine** Freunde |\n| Akkusativ | **meinen** Vater | **meine** Mutter | **mein** Kind | **meine** Freunde |\n| Dativ | **meinem** Vater | **meiner** Mutter | **meinem** Kind | **meinen** Freunden |\n| Genitiv | **meines** Vaters | **meiner** Mutter | **meines** Kindes | **meiner** Freunde |\n\nCambia la raíz y conserva la terminación: **dein Vater → deinen Vater → deinem Vater**; **deine Mutter → deiner Mutter**; **dein Kind → deinem Kind**; **deine Freunde → deinen Freunden**.\n\nRaíces: **mein** (mi), **dein** (tu), **sein** (su, de él/ello), **ihr** (su, de ella/ellos), **unser** (nuestro), **euer** (vuestro; ante terminación suele perder la segunda e: *euer → eure, eurem*), **Ihr** (su, de usted/ustedes, formal y con mayúscula).\n\nEjemplos: **Ich gebe deinem Bruder das Buch.** (Doy el libro a tu hermano.) **Ich helfe deiner Schwester.** (Ayudo a tu hermana.) **Wir fahren mit unserem Auto.** (Vamos en nuestro coche.)\n\n## 6. Demostrativos: dieser, diese, dieses\n\n**Dieser** (este/ese) se declina con terminaciones propias, como el artículo definido:\n\n| Caso | Masculino | Femenino | Neutro | Plural |\n|---|---|---|---|---|\n| Nominativ | **dieser** Mann | **diese** Frau | **dieses** Kind | **diese** Kinder |\n| Akkusativ | **diesen** Mann | **diese** Frau | **dieses** Kind | **diese** Kinder |\n| Dativ | **diesem** Mann | **dieser** Frau | **diesem** Kind | **diesen** Kindern |\n| Genitiv | **dieses** Mannes | **dieser** Frau | **dieses** Kindes | **dieser** Kinder |\n\nComparación esencial: **der Mann** (el hombre) → **dem Mann** (al/con el hombre); **dieser Mann** (este hombre) → **diesem Mann** (a/con este hombre); **dein Mann** (tu marido) → **deinem Mann** (a/con tu marido).\n\n## 7. Los pronombres personales también cambian\n\n| Nominativ | Akkusativ | Dativ |\n|---|---|---|\n| ich | **mich** | **mir** |\n| du | **dich** | **dir** |\n| er | **ihn** | **ihm** |\n| sie (ella) | **sie** | **ihr** |\n| es | **es** | **ihm** |\n| wir | **uns** | **uns** |\n| ihr (vosotros) | **euch** | **euch** |\n| sie (ellos) | **sie** | **ihnen** |\n| Sie (usted/ustedes) | **Sie** | **Ihnen** |\n\nEjemplos: **Ich sehe dich** (te veo, Akkusativ); **Ich helfe dir** (te ayudo, Dativ); **Er gibt mir das Buch** (me da el libro).\n\n## 8. El caso que exige el verbo\n\nEl sujeto siempre va en nominativo. Después, aprende cada verbo con su complemento, no una traducción aislada:\n\n- **sein + Nominativ**: *Er ist Lehrer.* — Es profesor.\n- **haben / brauchen + Akkusativ**: *Ich habe einen Bruder. Ich brauche einen Apfel.*\n- **helfen / danken / antworten / zuhören / gratulieren / folgen / gehören / gefallen / schmecken / vertrauen / begegnen / passen / fehlen / schaden / ähneln / zustimmen + Dativ**: *Ich helfe dir; ich danke meinem Vater; das Buch gehört meiner Schwester.*\n- Otros verbos frecuentes con dativo: **wehtun, gelingen, verzeihen, gehorchen, schwerfallen, einfallen, raten, drohen, passieren, nützen, glauben** (creer a alguien). Aprende cada uno con su ejemplo y su caso.\n\n## 9. Verbos con Dativ + Akkusativ\n\nCuando hay destinatario y cosa, la pauta típica es **Nominativ + verbo + Dativ (persona) + Akkusativ (cosa)**:\n\n- **geben**: *Ich gebe meinem Kind ein Buch.* — Doy un libro a mi hijo.\n- **zeigen**: *Sie zeigt ihrem Bruder das Foto.* — Ella enseña la foto a su hermano.\n- **schenken**: *Wir schenken unserer Mutter Blumen.* — Regalamos flores a nuestra madre.\n- **schicken**: *Er schickt seinem Freund eine Nachricht.* — Envía un mensaje a su amigo.\n- **erklären**: *Der Lehrer erklärt den Schülern die Regel.* — El profesor explica la regla a los alumnos.\n\nSi ambos complementos son sustantivos, suele ir primero Dativ y después Akkusativ. Si uno es pronombre, el pronombre suele adelantarse: **Ich gebe meinem Kind das Buch → Ich gebe es meinem Kind → Ich gebe ihm das Buch**.\n\n## 10. Verbos con dos acusativos\n\nNo conviertas automáticamente todo segundo complemento en dativo. Algunos verbos admiten dos acusativos:\n\n- **fragen**: *Ich frage dich etwas.* (Te pregunto algo.)\n- **kosten**: *Das kostet mich zehn Euro.* (Eso me cuesta diez euros.)\n- **lehren**: *Sie lehrt die Kinder Deutsch.* (Enseña alemán a los niños.)\n- **nennen**: *Sie nennen ihn einen Experten.* (Lo llaman experto.)\n\nEn *Sie nennen ihn einen Experten*, **ihn** y **einen Experten** están en Akkusativ.\n\n## 11. Verbos impersonales y sujeto formal\n\nEn expresiones meteorológicas se usa normalmente **es** como sujeto formal en nominativo: **Es regnet.** (Llueve.) / **Es schneit.** (Nieva.) No hay una persona que realice la acción; aun así, la estructura alemana lleva *es*.\n\n## 12. Método de análisis con ejemplos\n\n**Ich helfe deinem Bruder.** 1) verbo *helfen* exige Dativ; 2) *ich* es sujeto, Nominativ; 3) *dein Bruder* es masculino singular en Dativ; 4) por eso **dein → deinem**.\n\n**Ich sehe deinen Bruder.** 1) *sehen* lleva Akkusativ; 2) masculino singular en Akkusativ; 3) **dein → deinen**.\n\n**Der Mann gibt dem Kind seinen Ball.** *der Mann* = Nominativ; *dem Kind* = Dativ (destinatario); *seinen Ball* = Akkusativ (cosa entregada). Primero decides la función y luego aplicas la terminación.\n",
+      "title": "Kasus: función, construcción y contexto",
+      "summary": "Analiza la Ergänzung que selecciona el verbo y después identifica la forma del grupo nominal.",
+      "content": "## Método de análisis según el patrón del curso\n\n1. Localiza el verbo y consulta qué construcción pide.\n2. Marca el Nominativ (1), la primera Ergänzung que corresponda y, si existe, la tercera.\n3. Comprueba el caso pedido por el verbo o la preposición.\n4. Solo entonces interpreta la forma del artículo, posesivo o pronombre.\n\nNo intentes decidir por género solamente: algunas formas coinciden entre casos. Por ejemplo, **meine Tochter** tiene la misma forma en Nominativ y Akkusativ.\n\n- **Meine Tochter (1) sieht mein Kind (2).** Con **sehen**, el sujeto va en Nominativ y la otra Ergänzung en Akkusativ.\n- **Mein Kind (1) sieht meine Tochter (2).** Cambia quién es el sujeto; la forma **meine Tochter** sigue igual.\n- **Ich (1) helfe dir (2).** La lista del curso indica **helfen + Dativ**.\n- **Ich (1) sehe dich (2).** En esta construcción, **sehen** lleva Akkusativ.\n\nLa forma aislada no siempre deja ver el caso. Se determina por la función y por la construcción de la oración, como en los ejemplos de **mein Kind / meine Tochter**.\n\n## Dos Ergänzungen\n\n**Nominativ (1) + Verb + Akkusativ (2):** **Ich (1) habe meine Eltern (2) angerufen.**\n\n**Ausnahme: Dativ-Ergänzung:** **Ich (1) danke dir (2).** Aprende los verbos de la lista con su patrón, por ejemplo **antworten + Dativ**, **helfen + Dativ**, **gefallen + Dativ** y **zuhören + Dativ**.\n\n## Dativ + Akkusativ\n\n**Nominativ (1) + Verb + Dativ (2) + Akkusativ (3):** **Ich (1) gebe meinem Kind (2) ein Buch (3).**\n\n## Zwei Akkusativ-Ergänzungen\n\nCon **nennen** aparecen dos Ergänzungen en Akkusativ: **Sie (1) nennt ihn (2) einen Lügner (3).** Cuando un pronombre y un sustantivo aparecen juntos, observa su posición: el pronombre suele ir delante del sustantivo.\n\n> **Nota propia:** la forma escrita de un grupo no siempre revela por sí sola el caso; aquí se reconoce por la construcción verbal y la función en la frase. No hace falta buscar una equivalencia directa en español.",
       "level": "A1",
       "order": 42
     },
@@ -22506,9 +24484,9 @@
       "id": "lesson_043",
       "categoryId": "cases",
       "subcategoryId": "grammar_cases_prepositions",
-      "title": "Casos II: preposiciones y complementos preposicionales",
-      "summary": "Elegir Akkusativ o Dativ según la preposición y diferenciarlo de los verbos con preposición.",
-      "content": "## 1. Preposiciones con caso fijo\n\nLa preposición determina el caso del grupo nominal que la sigue. Estas listas se aprenden de memoria.\n\n**Akkusativ:** **bis, durch, entlang, gegen, um, für, ohne**.\n- **durch den Park** — por el parque.\n- **für meinen Bruder** — para mi hermano.\n- **ohne einen Kaffee** — sin un café.\n- **um den Tisch** — alrededor de la mesa.\n\n**Dativ:** **ab, aus, bei, gegenüber, mit, nach, seit, von, zu**.\n- **mit dem Bus** — en autobús.\n- **aus der Türkei** — de Turquía.\n- **bei meiner Mutter** — en casa de mi madre / con mi madre.\n- **nach dem Essen** — después de comer.\n- **zu dem Arzt / zum Arzt** — al médico.\n- **seit einem Jahr** — desde hace un año.\n\nLa preposición conserva su caso aunque la traducción española no lo muestre.\n\n## 2. Wechselpräpositionen: Dativ o Akkusativ\n\nLas preposiciones **in, an, auf, über, unter, vor, hinter, neben, zwischen** pueden ir con acusativo o dativo.\n\n- **Wo? (¿dónde?) → Dativ**, ubicación o posición: **Die Bücher liegen auf dem Tisch.** — Los libros están sobre la mesa.\n- **Wohin? (¿adónde?) → Akkusativ**, dirección o cambio de ubicación: **Ich lege das Buch auf den Tisch.** — Pongo el libro sobre la mesa.\n\nMás contrastes:\n- **Ich bin in der Küche.** (Wo? Dativ) / **Ich gehe in die Küche.** (Wohin? Akkusativ).\n- **Das Bild hängt an der Wand.** (Wo? Dativ) / **Ich hänge das Bild an die Wand.** (Wohin? Akkusativ).\n\nNo basta con que haya movimiento físico: importa si se expresa ubicación o destino/cambio de posición. **Ich laufe im Park** describe dónde corro (dativo); **Ich laufe in den Park** indica hacia dónde entro (acusativo).\n\n## 3. Verbos con complemento preposicional\n\nAquí no basta con preguntar Wo? o Wohin? El verbo selecciona una preposición concreta y esa preposición lleva su caso. Aprende siempre el bloque **verbo + preposición + caso**.\n\nEjemplos frecuentes:\n- **denken an + Akkusativ**: pensar en. **Ich denke an dich.**\n- **achten auf + Akkusativ**: prestar atención a. **Achte auf den Verkehr.**\n- **leiden an + Dativ**: padecer. **Er leidet an einer Krankheit.**\n\nLa lista no se puede deducir con una regla general: consulta y memoriza la preposición y el caso de cada verbo. No confundas **warten auf + Akkusativ** con una preposición local de doble caso: en esta construcción el verbo exige **auf + Akkusativ**.",
+      "title": "Kasus II: preposiciones y Präpositionalergänzungen",
+      "summary": "Memoriza el caso fijo de cada preposición y el bloque verbo + preposición + caso.",
+      "content": "## Präpositionen mit festem Kasus\n\nAprende cada preposición junto al caso de la lista del curso.\n\n**Akkusativ:** **bis, durch, entlang, gegen, um, für, ohne**.\n\n- **durch den Park**\n- **für meinen Bruder**\n- **ohne einen Kaffee**\n- **um den Tisch**\n\n**Dativ:** **ab, aus, bei, gegenüber, mit, nach, seit, von, zu**.\n\n- **mit dem Bus**\n- **aus der Türkei**\n- **bei meiner Mutter**\n- **nach dem Essen**\n- **zu dem Arzt / zum Arzt**\n- **seit einem Jahr**\n\n## Wechselpräpositionen\n\n**in, an, auf, über, unter, vor, hinter, neben, zwischen** pueden llevar Dativ o Akkusativ.\n\n- **Wo? + Dativ:** **Die Bücher liegen auf dem Tisch.**\n- **Wohin? + Akkusativ:** **Ich lege das Buch auf den Tisch.**\n- **Wo?** **Ich bin in der Küche.** / **Wohin?** **Ich gehe in die Küche.**\n\nImporta si la frase sitúa algo o presenta un destino/cambio de posición; el movimiento físico por sí solo no decide el caso.\n\n## Verben mit Präpositionalergänzung\n\nMemoriza la combinación **Verb + Präposition + Kasus**:\n\n- **denken an + Akkusativ:** **Ich denke an dich.**\n- **achten auf + Akkusativ:** **Achte auf den Verkehr.**\n- **leiden an + Dativ:** **Er leidet an einer Krankheit.**\n\n> **Nota propia:** esta parte desarrolla las listas y distinciones indicadas por tu profesora; no uses sustituciones directas al español para elegir el caso. Algunas preposiciones y verbos admiten varias construcciones: sigue el ejemplo concreto del curso.",
       "level": "A1",
       "order": 43
     },
@@ -22516,18 +24494,88 @@
       "id": "lesson_044",
       "categoryId": "grammar",
       "subcategoryId": "grammar_local_prepositions",
-      "title": "Am, um, im y nach: expresiones temporales y geográficas",
-      "summary": "Aplicar las contracciones y preposiciones más frecuentes con lugares y tiempo.",
-      "content": "**im = in dem**: se usa con dativo masculino/neutro y con meses: **im Park**, **im Kino**, **im Januar**.\n\n**ins = in das**: destino hacia el interior, acusativo neutro: **ins Kino**, **ins Restaurant**. Para femenino se mantiene la forma separada: **in die Bäckerei**.\n\n**am = an dem**: se usa con días y fechas: **am Montag**, **am 3. Mai**; también en expresiones como **am Morgen** (por la mañana).\n\n**um** se usa para la hora: **um acht Uhr**, **um halb neun**.\n\n**nach** se usa con ciudades y países sin artículo para indicar destino (**nach Berlin**, **nach Spanien**), con **Hause** (**nach Hause**) y en expresiones temporales como **nach dem Essen** (después de comer). En esta última construcción, **nach** lleva dativo.\n\nComparación: **Ich fahre nach Berlin** (destino ciudad); **Ich bin in Berlin** (ubicación); **Ich gehe ins Kino** (destino interior); **Ich bin im Kino** (ubicación).",
+      "title": "Am, um, im y nach: tiempo y lugares",
+      "summary": "Distinguir patrones para horas, días, meses, ciudades y ubicaciones.",
+      "content": "- **im = in dem:** **im Park**, **im Kino**, **im Januar**.\n- **ins = in das:** **ins Kino**, **ins Restaurant**. Con femenino: **in die Bäckerei**.\n- **am = an dem:** **am Montag**, **am 3. Mai**, **am Morgen**.\n- **um** con una hora concreta: **um acht Uhr**, **um halb neun**.\n- **nach** con ciudades y países sin artículo: **nach Berlin**, **nach Spanien**; también **nach Hause** y **nach dem Essen**.\n\nCompara los patrones en alemán:\n\n- **Ich fahre nach Berlin.** / **Ich bin in Berlin.**\n- **Ich gehe ins Kino.** / **Ich bin im Kino.**\n- **Ich komme am Montag um acht Uhr.**",
       "level": "A1",
       "order": 44
+    },
+    {
+      "id": "lesson_045",
+      "categoryId": "grammar",
+      "subcategoryId": "grammar_cases",
+      "title": "Kasus: cómo analizar las Ergänzungen",
+      "summary": "Sigue la regla del profesor: localiza el verbo, cuenta sus Ergänzungen y asigna el caso que pide cada construcción.",
+      "content": "## Cómo leer las reglas\n\nLos números **(1), (2), (3)** identifican la función de cada Ergänzung en el esquema; no son pasos de traducción. Primero localiza el verbo conjugado. Después pregunta qué elementos exige o admite esa construcción y comprueba qué caso lleva cada uno. Memoriza los verbos con su patrón, no solo como palabras sueltas.\n\n## A. Ohne Präposition\n\n### A.1 Verben mit einer obligatorischen Ergänzung\n\n**Faustregel:** **Nominativ (1) + Verb.** El número 1 señala el sujeto gramatical.\n\n- **Es (1) regnet.** `Es` ocupa la posición de sujeto en esta oración impersonal.\n\n### A.2 Verben mit zwei obligatorischen Ergänzungen\n\n**Faustregel:** **Nominativ (1) + Verb + Akkusativ (2).**\n\n- **Ich (1) habe meine Eltern (2) angerufen.** `Ich` es Nominativ; `meine Eltern` es la Ergänzung en Akkusativ que pide **anrufen**. El verbo separable aparece como **angerufen** en Perfekt.\n\n**Ausnahme: Verben mit Dativ-Ergänzung.** No apliques Akkusativ por defecto: algunos verbos seleccionan Dativ.\n\n- **Ich (1) antworte dir (2).**\n- **Das Kind (1) ähnelt seiner Mutter (2).**\n- **Wir (1) begegnen dem Lehrer (2).**\n- **Das Buch (1) gefällt mir (2).**\n\nAprende con este patrón los verbos de la lista de clase: **antworten, ähneln, begegnen, danken, drohen, einfallen, fehlen, folgen, gefallen, gehören, gehorchen, gelingen, glauben, gratulieren, helfen, nützen, passen, passieren, raten, schaden, schmecken, schwerfallen, vertrauen, verzeihen, wehtun, zuhören, zustimmen**. Por ejemplo, **helfen + Dativ**, **gehören + Dativ**, **zuhören + Dativ**.\n\n### A.3 Verben mit drei Ergänzungen\n\n**Faustregel:** **Nominativ (1) + Verb + Dativ (2) + Akkusativ (3).**\n\n- **Ich (1) gebe meinem Kind (2) ein Buch (3).**\n- **Ich (1) kaufe meinem Kind (2) ein Spielzeug (3).**\n\nEl destinatario va en Dativ y la cosa que se da o compra en Akkusativ, según este patrón.\n\n### Verben mit zwei Akkusativ-Ergänzungen\n\nLa lista de clase incluye **fragen, kosten, lehren, nennen, rufen** y **heißen**. En los ejemplos se ven las dos Ergänzungen en Akkusativ:\n\n- **Ich (1) frage dich (2) etwas (3).**\n- **Das (1) kostet mich (2) einen Euro (3).**\n- **Sie (1) nennt ihn (2) einen Lügner (3).**\n\nCompara **Sie nennt den Mann einen Lügner** con **Sie nennt ihn einen Lügner**: `den Mann` e `ihn` conservan Akkusativ; al usar un pronombre, este suele colocarse antes del sustantivo.\n\n## B. Mit Präposition\n\n### B.1 Präpositionen mit festem Kasus\n\nAprende la preposición como parte de la construcción:\n\n| Kasus | Präpositionen de la lista de clase |\n| --- | --- |\n| Akkusativ | **bis, durch, entlang, gegen, um, für, ohne** |\n| Dativ | **ab, aus, bei, gegenüber, mit, nach, seit, von, zu** |\n\n### Wechselpräpositionen\n\n**in, an, auf, über, unter, vor, hinter, neben, zwischen** pueden llevar Dativ o Akkusativ. Para este grupo, usa las preguntas espaciales del profesor:\n\n- **Wo? + Dativ:** **Die Bücher liegen auf dem Tisch.** La ubicación ya está establecida.\n- **Wohin? + Akkusativ:** **Ich lege das Buch auf den Tisch.** Se expresa el destino del movimiento.\n\n### B.2 Verben mit Präpositionalergänzung\n\nAquí el verbo fija la preposición y el caso; aprende la combinación entera:\n\n- **denken an + Akkusativ:** **Ich denke an den Termin.**\n- **achten auf + Akkusativ:** **Sie achtet auf den Verkehr.**\n- **leiden an + Dativ:** **Er leidet an einer Krankheit.**\n\n> **Nota propia:** esta guía desarrolla las reglas que has compartido. El caso lo decide la construcción alemana del verbo o la preposición; no lo deduzcas por una equivalencia directa con el español. Algunas preposiciones, como **entlang**, y algunos verbos tienen más de una construcción; usa aquí la que os haya indicado tu profesora.",
+      "level": "A1",
+      "order": 45
+    },
+    {
+      "id": "lesson_046",
+      "categoryId": "grammar",
+      "subcategoryId": "grammar_possessives",
+      "title": "Mein, meine y el caso del sustantivo",
+      "summary": "El posesivo no se conjuga: su terminación concuerda con género, número y caso del nombre que acompaña.",
+      "content": "**Mein** no cambia según quién posea algo; cambia su terminación según el sustantivo que acompaña. Compara estas formas en Nominativ y Akkusativ:\n\n| | Nominativ | Akkusativ |\n| --- | --- | --- |\n| masculino: der Vater | **mein Vater** | **meinen Vater** |\n| femenino: die Tochter | **meine Tochter** | **meine Tochter** |\n| neutro: das Kind | **mein Kind** | **mein Kind** |\n| plural: die Eltern | **meine Eltern** | **meine Eltern** |\n\nEl género del nombre no cambia: **das Kind** y **die Tochter** mantienen su artículo definido. El posesivo toma la terminación correspondiente.\n\n- **Mein Kind sieht meine Tochter.** `Mein Kind` es el sujeto; `meine Tochter` es la Ergänzung en Akkusativ.\n- **Meine Tochter sieht mein Kind.** Ahora cambia quién ocupa cada función.\n\nLa forma **meine Tochter** coincide en Nominativ y Akkusativ; la oración y la construcción permiten reconocer su función. En neutro, **mein Kind** tampoco cambia entre estos dos casos.\n\nMuchos sustantivos terminados en **-e** son femeninos: **die Tochter, die Straße, die Geige**. Es una tendencia, no una regla sin excepciones: **das Ende** y **der Junge**. Aprende cada sustantivo con su artículo.\n\nMás familia: **der Vater, die Mutter, die Eltern, der Bruder, die Schwester, der Sohn, die Tochter, das Kind, die Familie**. Estado civil: **ledig**, **verheiratet**. **Leider** es un adverbio: **Leider ist mein Bruder nicht da.**",
+      "level": "A1",
+      "order": 46
+    },
+    {
+      "id": "lesson_047",
+      "categoryId": "vocabulary",
+      "subcategoryId": "vocab_routines",
+      "title": "Rutina y momentos del día",
+      "summary": "Expresar rutinas con momentos del día, conectores, frecuencia y actividades cotidianas.",
+      "content": "## Momente des Tages\n\n- **morgens**: hábito o momento general. **Morgens bin ich oft wach.**\n- **am Morgen**: un momento concreto. **Am Morgen lese ich die Nachrichten.**\n- **vormittags, mittags, nachmittags, abends**: **Ich arbeite vormittags und dusche abends.**\n- **am Sonntagabend** nombra una tarde-noche concreta; **sonntagabends** expresa una rutina. **Sonntagabends besuche ich meine Familie.**\n\nLos nombres sustantivos llevan mayúscula: **der Sonntag, der Abend, der Sonntagabend**. Los adverbios **morgens** y **sonntagabends** van en minúscula.\n\n## Conectores y frecuencia\n\nPara ordenar lo que haces: **zuerst** (primero), **dann** (después), **danach** (a continuación), **später** (más tarde).\n\n**oft** = frecuente; **manchmal** = algunas veces; **meistens** = la mayoría de las veces.\n\n- **Zuerst dusche ich, dann frühstücke ich.**\n- **Danach gehe ich zur Arbeit.**\n- **Später lese ich die Nachrichten.**\n- **Ich treffe manchmal Freunde.**\n- **Ich schlafe meistens gut.**\n- **Ich schlafe oft nur wenig.**\n- **Das Kind bleibt heute allein zu Hause.**\n- **Ich bin noch wach.** / **Ich schlafe.**\n- **Heute mache ich nichts.**\n\nPara preguntar cómo expresar algo: **Wie sagt man ... auf Deutsch?** Para describir: **beschreiben**; para escribir: **schreiben**.\n\nEn la ciudad y los estudios: **die Nachrichten, die Mensa, die Bibliothek**. **Ich besuche die Bibliothek.** / **Mein Kind isst in der Mensa.** Para clase de violín: **der Geigenunterricht** o **die Geigenstunde**. **Ich habe um fünf Uhr Geigenunterricht.**",
+      "level": "A1",
+      "order": 47
+    },
+    {
+      "id": "lesson_048",
+      "categoryId": "vocabulary",
+      "subcategoryId": "vocab_time",
+      "title": "Preguntar y decir la hora",
+      "summary": "Distinguir Uhrzeit y duración, formar horas oficiales e informales y usar um y von ... bis.",
+      "content": "## Preguntar y responder\n\nLas preguntas habituales son **Wie spät ist es?** y **Wie viel Uhr ist es?** La respuesta empieza con **Es ist ...**\n\n## Offizielle Uhrzeit\n\nEn horarios, estaciones y contextos formales se suele usar el formato de 24 horas y se dice la hora exacta:\n\n- **07:05 — Es ist sieben Uhr fünf.**\n- **08:15 — Es ist acht Uhr fünfzehn.**\n- **17:20 — Es ist siebzehn Uhr zwanzig.**\n\n## Inoffizielle Uhrzeit\n\nEn la conversación cotidiana se usa con frecuencia el formato de 12 horas y se cuenta desde la hora más cercana:\n\n- **7:05 — fünf nach sieben**\n- **7:15 — Viertel nach sieben**\n- **7:30 — halb acht**; se nombra la hora que empieza después de la mitad.\n- **7:45 — Viertel vor acht**\n- **7:50 — zehn vor acht**\n\nLas formas con **Viertel** pueden variar regionalmente. Para evitar dudas en un horario, usa la forma oficial de 24 horas.\n\n## Uhr, Stunde y um\n\n**Uhr** aparece al indicar la hora del reloj: **Es ist acht Uhr.** **Eine Stunde** indica duración: **Der Unterricht dauert eine Stunde.** No son intercambiables.\n\n**Um** señala cuándo ocurre algo: **Der Geigenunterricht beginnt um fünf Uhr.** También se puede decir **um halb sechs**.\n\n## Von ... bis\n\nUsa **von ... bis ...** para marcar los dos límites:\n\n- **Der Unterricht ist von neun bis zehn Uhr.**\n- **Die Bibliothek ist von Montag bis Freitag geöffnet.**\n\nEn las horas, a menudo basta con decir **Uhr** al final: **von neun bis zehn Uhr**.",
+      "level": "A1",
+      "order": 48
+    },
+    {
+      "id": "lesson_049",
+      "categoryId": "vocabulary",
+      "subcategoryId": "vocab_routines",
+      "title": "Comprar, pedir y hablar por teléfono",
+      "summary": "Diferenciar verbos parecidos y usar frases naturales en tiendas, comidas y llamadas.",
+      "content": "## Kaufen, verkaufen, einkaufen\n\n- **kaufen**: comprar algo: **Ich kaufe ein Buch.**\n- **verkaufen**: vender algo: **Sie verkauft ihr Fahrrad.**\n- **einkaufen**: hacer la compra o ir de compras: **Wir kaufen heute ein.** Es separable: **Ich kaufe heute ein.**\n\n**Möchten**, **wollen** y **mögen** no son intercambiables:\n\n- **Ich möchte einen Tee.** — petición cortés.\n- **Ich will heute einkaufen.** — intención o voluntad.\n- **Ich mag Tee.** — gusto o preferencia.\n\n**Möchten** se usa como forma cortés; **mögen** expresa gusto.\n\n## En una tienda o al comer\n\n- **Bei uns** ... — en nuestro lugar / con nosotros, según el contexto.\n- **die Einladung**, **gleich**, **fertig**, **wechseln**, **der Moment**.\n- **Wer kommt dran?** pregunta quién sigue.\n- **Sonst noch etwas?** pregunta si se desea algo más.\n- **Was möchten Sie nehmen?** / **Ich nehme einen Kaffee.**\n- **Schmeckt es Ihnen?** / **Es schmeckt gut.** / **Ich bin wirklich satt.**\n\n**Gleichfalls** se usa como respuesta equivalente a un deseo o saludo; no significa por sí solo que la comida también tenga buen sabor. Para preguntar si algo también le gusta a alguien: **Schmeckt es Ihnen auch?**\n\n## Teléfono\n\n- **mit jemandem telefonieren**: mantener una conversación por teléfono; **mit** rige Dativ.\n- **jemanden anrufen**: iniciar una llamada a una persona; la persona va en Akkusativ.\n\n**Ich telefoniere mit meiner Tochter.** / **Ich rufe meine Tochter an.**",
+      "level": "A1",
+      "order": 49
+    },
+    {
+      "id": "lesson_050",
+      "categoryId": "pronunciation",
+      "subcategoryId": "pronunciation_vowels",
+      "title": "Acento y vocal larga no son lo mismo",
+      "summary": "Marcar la cantidad vocálica por pronunciación y no deducirla solo del acento.",
+      "content": "El **acento** indica qué sílaba destaca; la **cantidad** indica si su vocal es larga o corta. En alemán pueden coincidir, pero el acento no convierte automáticamente una vocal en larga:\n\n- Acento con vocal corta: **Mutter**, **kommen**, **bitte**.\n- Vocal larga: **sehen**, **nehmen**, **Sohn**.\n- **ie** suele representar una /iː/ larga: **Geige**, **Bibliothek**.\n- **h** después de una vocal puede señalar longitud: **sehen**, **Uhr**.\n\nLas consonantes dobles suelen acompañar vocales cortas (**Mutter**, **kommen**), pero estas pistas tienen excepciones y no sustituyen escuchar o consultar la pronunciación. Los diptongos **ei, au, eu** son secuencias vocálicas propias; no conviene interpretarlos como dos vocales largas independientes.\n\n> **Nota propia, no una regla de tu profesora:** no hay una regla fonética general que obligue a que toda vocal tónica sea larga ni un máximo universal de dos vocales largas en una palabra compuesta. Si en un ejercicio la profesora pide esa convención, úsala como formato de ese ejercicio; para anotar la pronunciación real hay que comprobar cada palabra. Por eso en este vocabulario la marca `long` no se asigna automáticamente a cada sílaba tónica.",
+      "level": "A1",
+      "order": 50
+    },
+    {
+      "id": "lesson_051",
+      "categoryId": "verbs",
+      "subcategoryId": "verbs_vowel_change",
+      "title": "Verbos: conjugación y cambio vocálico",
+      "summary": "Conjugar sehen, bleiben, besuchen, schreiben, treffen, nehmen, schlafen y können.",
+      "content": "| Infinitiv | ich | du | er/sie/es | wir |\n| --- | --- | --- | --- | --- |\n| **sehen** | sehe | **siehst** | **sieht** | sehen |\n| **treffen** | treffe | **triffst** | **trifft** | treffen |\n| **nehmen** | nehme | **nimmst** | **nimmt** | nehmen |\n| **schlafen** | schlafe | **schläfst** | **schläft** | schlafen |\n| **können** | **kann** | **kannst** | **kann** | können |\n| **bleiben** | bleibe | bleibst | bleibt | bleiben |\n| **besuchen** | besuche | besuchst | besucht | besuchen |\n| **schreiben** | schreibe | schreibst | schreibt | schreiben |\n\nEn **sehen**, **treffen** y **nehmen**, la vocal de la raíz cambia en **du** y **er/sie/es**. **Schlafen** cambia **a → ä** en esas personas. **Bleiben, besuchen** y **schreiben** no cambian la vocal de la raíz. **Können** es modal e irregular: **ich kann**.\n\n- **Ich sehe meine Tochter.**\n- **Mein Kind sieht meine Tochter.**\n- **Meine Tochter besucht die Bibliothek.**\n- **Ich kann heute nicht bleiben.** En una oración principal con modal, el infinitivo va al final.\n- **Ich schreibe eine Nachricht.**",
+      "level": "A1",
+      "order": 51
     }
   ],
   "lessonDoubts": [
     {
       "id": "doubt_long_vowels_multiple",
       "question": "¿Puede una palabra tener dos vocales largas?",
-      "answer": "Solo si es compuesta"
+      "answer": ""
     },
     {
       "id": "doubt_stress_long_vowel",
