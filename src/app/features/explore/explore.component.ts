@@ -78,6 +78,39 @@ import {
             </label>
           </div>
 
+          <!-- Morphological filters -->
+          <div class="filter-group">
+            <h3 class="filter-group__title">Cambio vocálico</h3>
+            <label class="checkbox-item">
+              <input type="radio" name="vowel-change" [value]="null" [ngModel]="filter().vowelChange" (ngModelChange)="setFilter({ vowelChange: $event })" />
+              Cualquiera
+            </label>
+            <label class="checkbox-item">
+              <input type="radio" name="vowel-change" [value]="true" [ngModel]="filter().vowelChange" (ngModelChange)="setFilter({ vowelChange: $event })" />
+              Sí, verbos con cambio
+            </label>
+            <label class="checkbox-item">
+              <input type="radio" name="vowel-change" [value]="false" [ngModel]="filter().vowelChange" (ngModelChange)="setFilter({ vowelChange: $event })" />
+              Sin cambio vocálico
+            </label>
+          </div>
+
+          <div class="filter-group">
+            <h3 class="filter-group__title">Declinación por casos</h3>
+            <label class="checkbox-item">
+              <input type="radio" name="case-forms" [value]="null" [ngModel]="filter().caseForms" (ngModelChange)="setFilter({ caseForms: $event })" />
+              Cualquiera
+            </label>
+            <label class="checkbox-item">
+              <input type="radio" name="case-forms" [value]="true" [ngModel]="filter().caseForms" (ngModelChange)="setFilter({ caseForms: $event })" />
+              Tiene formas por caso
+            </label>
+            <label class="checkbox-item">
+              <input type="radio" name="case-forms" [value]="false" [ngModel]="filter().caseForms" (ngModelChange)="setFilter({ caseForms: $event })" />
+              Sin formas por caso
+            </label>
+          </div>
+
           <!-- Umlaut filter -->
           <div class="filter-group">
             <h3 class="filter-group__title">{{ 'explore.filter_umlaut' | translate }}</h3>

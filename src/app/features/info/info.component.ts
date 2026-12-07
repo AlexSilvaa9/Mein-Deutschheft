@@ -137,7 +137,7 @@ type InfoTab = 'guide' | 'technical';
           </article>
           <article class="info-card">
             <h2>Pronunciación</h2>
-            <p>Cada palabra guarda sílabas, acento principal, acentos secundarios, vocales con cantidad corta/larga y ocurrencias de patrones. Una palabra puede tener varias vocales largas, pero la cantidad vocálica y el acento son propiedades independientes. Las posiciones son 1-indexadas.</p>
+            <p>Cada palabra guarda sílabas, acento principal, acentos secundarios, vocales con cantidad corta/larga y ocurrencias de patrones. Según la regla del curso, una palabra puede tener varias vocales largas solo si es compuesta y las vocales largas deben coincidir con las sílabas acentuadas. Las posiciones son 1-indexadas.</p>
           </article>
           <article class="info-card">
             <h2>Persistencia local</h2>

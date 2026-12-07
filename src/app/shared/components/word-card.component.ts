@@ -39,6 +39,18 @@ import { TranslatorService } from '../../core/services/translator.service';
         <span class="tag tag--morphology" *ngIf="word.plural.form">
           Pl: {{ word.plural.form }}
         </span>
+        <span class="tag tag--verb" *ngIf="word.wordType === 'verb'">
+          ich {{ word.conjugation?.ich || word.lemma }}
+        </span>
+        <span class="tag tag--vowel-change" *ngIf="word.conjugation?.vowelChange">
+          <i class="bi bi-arrow-repeat" aria-hidden="true"></i> Cambio vocálico
+        </span>
+        <span class="tag tag--possessive" *ngIf="word.possessiveForms">
+          Possessivartikel · {{ word.possessiveForms.stem }}
+        </span>
+        <span class="tag tag--cases" *ngIf="word.caseForms">
+          <i class="bi bi-columns-gap" aria-hidden="true"></i> 4 casos
+        </span>
         <span class="tag tag--umlaut" *ngIf="word.plural.umlaut">
           Umlaut
         </span>
@@ -146,6 +158,10 @@ import { TranslatorService } from '../../core/services/translator.service';
     .tag--pattern { background: var(--highlight-color, var(--color-tag-pattern)); color: var(--color-tag-pattern-text); }
     .tag--structure { background: var(--color-tag-structure); color: var(--color-tag-structure-text); }
     .tag--domain { background: var(--color-tag-domain); color: var(--color-tag-domain-text); }
+    .tag--verb { background: var(--color-primary-light); color: var(--color-primary-dark); }
+    .tag--vowel-change { display: inline-flex; align-items: center; gap: .25rem; background: var(--color-danger-light); color: var(--color-danger); }
+    .tag--cases { display: inline-flex; align-items: center; gap: .25rem; background: var(--color-tag-domain); color: var(--color-tag-domain-text); }
+    .tag--possessive { display: inline-flex; align-items: center; gap: .25rem; background: var(--color-primary-light); color: var(--color-primary-dark); }
   `],
 })
 export class WordCardComponent {

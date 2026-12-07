@@ -578,6 +578,18 @@ export class VocabularyService {
       if (!hasQuantity) return false;
     }
 
+    // Vowel-change verbs
+    if (f.vowelChange !== null) {
+      const hasVowelChange = word.wordType === 'verb' && !!word.conjugation?.vowelChange;
+      if (hasVowelChange !== f.vowelChange) return false;
+    }
+
+    // Declension: nouns, possessives and other words with forms for grammatical cases
+    if (f.caseForms !== null) {
+      const hasCaseForms = !!word.caseForms || !!word.possessiveForms || !!word.declension;
+      if (hasCaseForms !== f.caseForms) return false;
+    }
+
     // Pronunciation patterns (OR)
     if (f.patternIds.length > 0) {
       const hasPattern = word.pronunciation.patterns.some(p => f.patternIds.includes(p.patternId));

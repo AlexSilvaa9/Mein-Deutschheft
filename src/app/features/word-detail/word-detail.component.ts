@@ -106,6 +106,62 @@ import { TranslatorService } from '../../core/services/translator.service';
             </dl>
           </div>
 
+          <!-- Possessive forms -->
+          <div class="detail-card detail-card--possessive" *ngIf="detailWord()!.possessiveForms as possessive">
+            <h2 class="detail-card__title">Possessivartikel · {{ possessive.stem }}</h2>
+            <div class="possessive-table-wrap">
+              <table class="possessive-table">
+                <thead><tr><th>Kasus</th><th>Maskulin</th><th>Feminin</th><th>Neutral</th><th>Plural</th></tr></thead>
+                <tbody>
+                  <tr><th>Nominativ</th><td>{{ possessive.nominativeMasculine }}</td><td>{{ possessive.nominativeFeminine }}</td><td>{{ possessive.nominativeNeuter }}</td><td>{{ possessive.nominativePlural }}</td></tr>
+                  <tr><th>Akkusativ</th><td>{{ possessive.accusativeMasculine }}</td><td>{{ possessive.accusativeFeminine }}</td><td>{{ possessive.accusativeNeuter }}</td><td>{{ possessive.accusativePlural }}</td></tr>
+                  <tr><th>Dativ</th><td>{{ possessive.dativeMasculine }}</td><td>{{ possessive.dativeFeminine }}</td><td>{{ possessive.dativeNeuter }}</td><td>{{ possessive.dativePlural }}</td></tr>
+                  <tr><th>Genitiv</th><td>{{ possessive.genitiveMasculine }}</td><td>{{ possessive.genitiveFeminine }}</td><td>{{ possessive.genitiveNeuter }}</td><td>{{ possessive.genitivePlural }}</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          <!-- Case forms -->
+          <div class="detail-card detail-card--cases" *ngIf="detailWord()!.caseForms as cases">
+            <h2 class="detail-card__title">Kasus · Singular und Plural</h2>
+            <div class="case-table-wrap">
+              <table class="case-table">
+                <thead>
+                  <tr><th></th><th>Singular</th><th>Plural</th></tr>
+                </thead>
+                <tbody>
+                  <tr><th>Nominativ</th><td>{{ cases.nominative }}</td><td>{{ cases.nominativePlural }}</td></tr>
+                  <tr><th>Akkusativ</th><td>{{ cases.accusative }}</td><td>{{ cases.accusativePlural }}</td></tr>
+                  <tr><th>Dativ</th><td>{{ cases.dative }}</td><td>{{ cases.dativePlural }}</td></tr>
+                  <tr><th>Genitiv</th><td>{{ cases.genitive }}</td><td>{{ cases.genitivePlural }}</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          <!-- Conjugation -->
+          <div class="detail-card detail-card--conjugation" *ngIf="detailWord()!.conjugation as conjugation">
+            <div class="conjugation-heading">
+              <h2 class="detail-card__title">Konjugation</h2>
+              <span class="vowel-change-badge" *ngIf="conjugation.vowelChange">
+                <i class="bi bi-arrow-repeat" aria-hidden="true"></i>
+                Cambio vocálico
+              </span>
+            </div>
+            <table class="conjugation-table">
+              <tbody>
+                <tr><th>ich</th><td [class.conjugation--changed]="conjugation.vowelChange">{{ conjugation.ich }}</td></tr>
+                <tr><th>du</th><td [class.conjugation--changed]="conjugation.vowelChange">{{ conjugation.du }}</td></tr>
+                <tr><th>er / sie / es</th><td [class.conjugation--changed]="conjugation.vowelChange">{{ conjugation.erSieEs }}</td></tr>
+                <tr><th>wir</th><td>{{ conjugation.wir }}</td></tr>
+                <tr><th>ihr</th><td>{{ conjugation.ihr }}</td></tr>
+                <tr><th>sie / Sie</th><td>{{ conjugation.sieSie }}</td></tr>
+              </tbody>
+            </table>
+            <p class="conjugation-note" *ngIf="conjugation.vowelChangeNote">{{ conjugation.vowelChangeNote }}</p>
+          </div>
+
           <!-- Pronunciation -->
           <div class="detail-card detail-card--pronunciation">
             <h2 class="detail-card__title">{{ 'word_detail.pronunciation' | translate }}</h2>
@@ -257,6 +313,26 @@ import { TranslatorService } from '../../core/services/translator.service';
       box-shadow: var(--shadow-sm); padding: 1.35rem 1.5rem;
     }
     .detail-card--pronunciation { grid-row: span 2; }
+    .possessive-table-wrap { overflow-x: auto; }
+    .possessive-table { width: 100%; border-collapse: collapse; }
+    .possessive-table th, .possessive-table td { border-bottom: 1px solid var(--color-border); padding: .42rem .5rem; text-align: left; }
+    .possessive-table thead th { color: var(--color-text-muted); font-size: .72rem; }
+    .possessive-table tbody th { color: var(--color-primary); font-size: .78rem; }
+    .possessive-table td { font-size: .86rem; font-weight: 650; }
+    .case-table-wrap { overflow-x: auto; }
+    .case-table { width: 100%; border-collapse: collapse; }
+    .case-table th, .case-table td { border-bottom: 1px solid var(--color-border); padding: .42rem .5rem; text-align: left; }
+    .case-table thead th { color: var(--color-text-muted); font-size: .72rem; }
+    .case-table tbody th { color: var(--color-primary); font-size: .78rem; }
+    .case-table td { font-size: .86rem; font-weight: 650; }
+    .conjugation-heading { display: flex; align-items: center; justify-content: space-between; gap: .75rem; }
+    .vowel-change-badge { display: inline-flex; align-items: center; gap: .35rem; border: 1px solid var(--color-danger); border-radius: 999px; background: var(--color-danger-light); color: var(--color-danger); font-size: .72rem; font-weight: 700; padding: .25rem .55rem; }
+    .conjugation-table { width: 100%; border-collapse: collapse; }
+    .conjugation-table th, .conjugation-table td { border-bottom: 1px solid var(--color-border); padding: .42rem .25rem; }
+    .conjugation-table th { color: var(--color-text-muted); font-size: .78rem; font-weight: 700; text-align: left; width: 42%; }
+    .conjugation-table td { font-size: .92rem; font-weight: 650; }
+    .conjugation--changed { color: var(--color-danger); }
+    .conjugation-note { margin: .65rem 0 0; color: var(--color-text-muted); font-size: .8rem; }
     .detail-card--notes { grid-column: 1 / -1; }
     .related-meanings { margin-bottom: 1rem; }
     .related-meanings__hint { color: var(--color-text-muted); margin: -.5rem 0 .75rem; }

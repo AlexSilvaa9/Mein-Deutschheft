@@ -60,6 +60,56 @@ export interface CompoundPart {
   meaning?: string;
 }
 
+export interface VerbConjugation {
+  ich: string;
+  du: string;
+  erSieEs: string;
+  wir: string;
+  ihr: string;
+  sieSie: string;
+  vowelChange: boolean;
+  vowelChangeNote?: string;
+}
+
+export interface NounCaseForms {
+  nominative: string;
+  accusative: string;
+  dative: string;
+  genitive: string;
+  nominativePlural: string;
+  accusativePlural: string;
+  dativePlural: string;
+  genitivePlural: string;
+}
+
+export interface DeclensionTable {
+  gender: 'masculine' | 'feminine' | 'neuter' | 'plural';
+  nominative: string;
+  accusative: string;
+  dative: string;
+  genitive: string;
+}
+
+export interface PossessiveForms {
+  stem: 'mein' | 'dein' | 'sein' | 'ihr' | 'unser' | 'euer';
+  nominativeMasculine: string;
+  nominativeFeminine: string;
+  nominativeNeuter: string;
+  nominativePlural: string;
+  accusativeMasculine: string;
+  accusativeFeminine: string;
+  accusativeNeuter: string;
+  accusativePlural: string;
+  dativeMasculine: string;
+  dativeFeminine: string;
+  dativeNeuter: string;
+  dativePlural: string;
+  genitiveMasculine: string;
+  genitiveFeminine: string;
+  genitiveNeuter: string;
+  genitivePlural: string;
+}
+
 // ─── Word ─────────────────────────────────────────────────────────────────────
 export interface Word {
   id: string;
@@ -78,6 +128,10 @@ export interface Word {
   pronunciation: Pronunciation;
   notes: string;
   wordType: WordType;
+  conjugation?: VerbConjugation;
+  caseForms?: NounCaseForms;
+  declension?: DeclensionTable;
+  possessiveForms?: PossessiveForms;
   compoundParts?: CompoundPart[];
 }
 
@@ -170,6 +224,8 @@ export interface FilterState {
   patternIds: string[];
   syllableCount: number | null;
   wordTypes: WordType[];
+  vowelChange: boolean | null;
+  caseForms: boolean | null;
   includeSubdomains: boolean;
 }
 
@@ -184,6 +240,8 @@ export const DEFAULT_FILTER: FilterState = {
   patternIds: [],
   syllableCount: null,
   wordTypes: [],
+  vowelChange: null,
+  caseForms: null,
   includeSubdomains: true,
 };
 

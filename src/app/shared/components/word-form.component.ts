@@ -359,6 +359,8 @@ export class WordFormComponent implements OnInit {
       },
       notes: v.notes,
       wordType: v.wordType,
+      conjugation: v.wordType === 'verb' ? this.word?.conjugation : undefined,
+      caseForms: v.wordType === 'noun' ? this.word?.caseForms : undefined,
       compoundParts: this.word?.compoundParts,
     };
 
